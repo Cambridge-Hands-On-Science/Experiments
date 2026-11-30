@@ -10,9 +10,9 @@ import pandoc
 # %%
 # OPTIONS
 PRINT_TWO_SIDED = True  # Will make sure experiments always start on an even page
-PRINT_SPECIFIC_EXPERIMENTS = ["Build a Penguin", "Microscopes & Cells"]  # set = None to print all
+PRINT_SPECIFIC_EXPERIMENTS = ["Horse Racing"]  # set = None to print all
 
-OUTPUT_FILENAME = "buildapenguin_microscopesandcells.pdf"
+OUTPUT_FILENAME = "test123.pdf"
 WRITE_OUTPUT_FILE = True
 DELETE_TEMP_DIRECTORY = True  # set False for debugging purposes. then delete it manually before running the code again
 
@@ -156,10 +156,12 @@ for location, experiment in tqdm.tqdm(printer_experiments):
             },
         )
 
+    # except Exception as e:
+    #     errors.append(
+    #         f'The script encountered a {str(e).split(":")[2].strip()} when converting the risk assessment for the experiment {location[2][:-3]}. This is often caused by an image linked in the Markdown which does not exist or is not in the correct location. While there may still be a PDF output for this, you should check there are no errors and correct the risk assessment.'
+    #     )
     except Exception as e:
-        errors.append(
-            f'The script encountered a {str(e).split(":")[2].strip()} when converting the risk assessment for the experiment {location[2][:-3]}. This is often caused by an image linked in the Markdown which does not exist or is not in the correct location. While there may still be a PDF output for this, you should check there are no errors and correct the risk assessment.'
-        )
+        errors.append(str(e))
 ##    #delete the html files as we go, in case there is limited hard drive space
 ##    os.remove(f'temp/{location[2][:-3]}.html')
 
