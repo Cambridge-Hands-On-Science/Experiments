@@ -2,7 +2,7 @@
 
 **(Brief Description)** - (Sentence to advertise experiment.)
 
-Last initially checked on yyyy-mm-dd by Name (email@cam.ac.uk) and double-checked on yyyy-mm-dd by Name (email@cam.ac.uk)
+Last initially checked on yyyy-mm-dd by Name (crsid) and double-checked on yyyy-mm-dd by Name (crsid)
 
 **Frequency of use:** n
 
@@ -102,6 +102,6 @@ If you need an image, insert it like this:
 
 ## Risk Assessment Check History
 
-**Check 1**: yyyy-mm-dd - Name (email@cam.ac.uk), **Check 2**: yyyy-mm-dd - Name (email@cam.ac.uk)
+**Check 1**: yyyy-mm-dd - Name (crsid), **Check 2**: yyyy-mm-dd - Name (crsid)
 
 <!-- (duplicate as necessary) -->
