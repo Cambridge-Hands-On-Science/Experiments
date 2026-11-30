@@ -12,8 +12,7 @@ The Pandoc program needs to be installed; please follow the instructions on this
 
 Git must also be installed, instructions for which can be found at https://git-scm.com/install (Windows v 2.52.0 x64 is definitely working)
 
-It also requries Wkhtmltopdf. On MacOS, this can be installed using `brew install homebrew/cask/wkhtmltopdf`.
-Installation instructions for other operating systems can be found at https://wkhtmltopdf.org (Wkhtmltopdf v. 0.12.6 is confirmed to be working; later versions may not be!)
+It also requries Wkhtmltopdf, instructions for download can be found at https://wkhtmltopdf.org/downloads.html (Wkhtmltopdf v. 0.12.6 is confirmed to be working; later versions may not be!)
 
 The following Python libraries are also needed: `PyPDF2`, `commonmark`, `tqdm`, `pdfkit`. These can be installed with the following command:
 
