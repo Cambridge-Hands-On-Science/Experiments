@@ -2,7 +2,7 @@
 
 **N/A** - N/A
 
-Last initially checked on 2024-12-16 by Jessica Trevelyan (jet81@cam.ac.uk) and double-checked on 2024-12-16 by Peter Methley (pm631@cam.ac.uk)
+Last initially checked on 2024-12-16 by Jessica Trevelyan (jet81) and double-checked on 2024-12-16 by Peter Methley (pm631)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -78,15 +78,15 @@ Call first aider in the event of an accident.
 
 ## Risk Assessment Check History 
 
-**Check 1**: 2018-02-03 - Fiona Coventry (fiona.coventry@cantab.net), **Check 2**: 2018-02-03 - Andrew Sellek (ads79@cam.ac.uk)
+**Check 1**: 2018-02-03 - Fiona Coventry (fiona.coventry@cantab.net), **Check 2**: 2018-02-03 - Andrew Sellek (ads79)
 
-**Check 1**: 2019-02-05 - Josh Garfinkel (jlg70@cam.ac.uk), **Check 2**: 2019-02-05 - Polly Hooton (prh43@cam.ac.uk)
+**Check 1**: 2019-02-05 - Josh Garfinkel (jlg70), **Check 2**: 2019-02-05 - Polly Hooton (prh43)
 
-**Check 1**: 2020-02-05 - Esmae Jemima Woods (ejw89@cam.ac.uk), **Check 2**: 2020-02-05 - Conor Cafolla (ctc43@cam.ac.uk)
+**Check 1**: 2020-02-05 - Esmae Jemima Woods (ejw89), **Check 2**: 2020-02-05 - Conor Cafolla (ctc43)
 
-**Check 1**: 2021-01-22 - Polly Hooton (prh43@cam.ac.uk), **Check 2**: 2021-01-22 - Grace Exley (gae23@cam.ac.uk)
+**Check 1**: 2021-01-22 - Polly Hooton (prh43), **Check 2**: 2021-01-22 - Grace Exley (gae23)
 
-**Check 1**: 2023-02-18 - John Leung (cfl35@cam.ac.uk), **Check 2**: 2023-02-18 - Asmita Niyogi (an637@cam.ac.uk)
+**Check 1**: 2023-02-18 - John Leung (cfl35), **Check 2**: 2023-02-18 - Asmita Niyogi (an637)
 
-**Check 1**: 2024-12-16 - Jessica Trevelyan (jet81@cam.ac.uk), **Check 2**: 2024-12-16 - Peter Methley (pm631@cam.ac.uk)
+**Check 1**: 2024-12-16 - Jessica Trevelyan (jet81), **Check 2**: 2024-12-16 - Peter Methley (pm631)
 

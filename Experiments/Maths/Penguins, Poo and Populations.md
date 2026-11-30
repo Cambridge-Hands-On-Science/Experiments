@@ -2,7 +2,7 @@
 
 **Counting when we can't count** - How can we count the number of penguins, there's far too many? Investigate several ecological techniques to use statistics to help us out. 
 
-Last initially checked on 2026-01-11 by Gemma Heinrich (gmh54@cam.ac.uk) and double-checked on  by  ()
+Last initially checked on 2026-01-11 by Gemma Heinrich (gmh54) and double-checked on  by  ()
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -135,22 +135,22 @@ In case of licking, call first aider, or tell parent to contact GP if child feel
 
 ## Risk Assessment Check History 
 
-**Check 1**: 2018-12-07 - Thomas Webster (tw432@alumni.cam.ac.uk), **Check 2**: 2019-02-04 - Conor Cafolla (ctc43@cam.ac.uk)
+**Check 1**: 2018-12-07 - Thomas Webster (tw432@alumni.cam.ac.uk), **Check 2**: 2019-02-04 - Conor Cafolla (ctc43)
 
-**Check 1**: 2020-02-05 - Esmae Jemima Woods (ejw89@cam.ac.uk), **Check 2**: 2020-02-05 - Conor Cafolla (ctc43@cam.ac.uk)
+**Check 1**: 2020-02-05 - Esmae Jemima Woods (ejw89), **Check 2**: 2020-02-05 - Conor Cafolla (ctc43)
 
-**Check 1**: 2021-01-22 - Conor Cafolla (ctc43@cam.ac.uk), **Check 2**: 2021-01-22 - Andrew Sellek (ads79@cam.ac.uk)
+**Check 1**: 2021-01-22 - Conor Cafolla (ctc43), **Check 2**: 2021-01-22 - Andrew Sellek (ads79)
 
-**Check 1**: 2022-02-05 - Andrew Sellek (ads79@cam.ac.uk), **Check 2**: 2022-02-09 - Conor Cafolla (ctc43@cam.ac.uk)
+**Check 1**: 2022-02-05 - Andrew Sellek (ads79), **Check 2**: 2022-02-09 - Conor Cafolla (ctc43)
 
-**Check 1**: 2023-02-10 - Margaret Johncock (mllyj2@cam.ac.uk), **Check 2**: 2023-02-12 - Joshua Wu (jw2311@cam.ac.uk)
+**Check 1**: 2023-02-10 - Margaret Johncock (mllyj2), **Check 2**: 2023-02-12 - Joshua Wu (jw2311)
 
-**Check 1**: 2024-01-30 - Lauren Mason (llm34@cam.ac.uk), **Check 2**: 2024-02-15 - Timothy Wong (chw55@cam.ac.uk)
+**Check 1**: 2024-01-30 - Lauren Mason (llm34), **Check 2**: 2024-02-15 - Timothy Wong (chw55)
 
-**Check 1**: 2025-01-12 - Margaret Johncock (mllyj2@cam.ac.uk), **Check 2**: 2025-01-30 - Isobel Gilham (ig419@cam.ac.uk)
+**Check 1**: 2025-01-12 - Margaret Johncock (mllyj2), **Check 2**: 2025-01-30 - Isobel Gilham (ig419)
 
-**Check 1**: 2026-01-11 - Henry Warburton (hw653@cam.ac.uk), **Check 2**: 2026-01-12 - Leah Helm (lkh53@cam.ac.uk) 
+**Check 1**: 2026-01-11 - Henry Warburton (hw653), **Check 2**: 2026-01-12 - Leah Helm (lkh53) 
 
-**Check 1**: 2026-11-19 - Gemma Heinrich (gmh54@cam.ac.uk), **Check 2**:  -  (@cam.ac.uk) 
+**Check 1**: 2026-11-19 - Gemma Heinrich (gmh54), **Check 2**:  -  (@cam.ac.uk) 
 
 

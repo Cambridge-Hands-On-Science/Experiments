@@ -113,29 +113,29 @@ For example:
 
 ## Risk Assessment Check History 
 
-**Check 1**: 2014-04-07 - William Benfold (wjb42@cam.ac.uk), **Check 2**: 2014-04-07 - Beatrice Tyrrell (bet23@cam.ac.uk)
+**Check 1**: 2014-04-07 - William Benfold (wjb42), **Check 2**: 2014-04-07 - Beatrice Tyrrell (bet23)
 
-**Check 1**: 2015-01-04 - Joseph Hooton (jh795@cam.ac.uk), **Check 2**: 2015-01-22 - Tom Comerford (tafc2@cam.ac.uk)
+**Check 1**: 2015-01-04 - Joseph Hooton (jh795), **Check 2**: 2015-01-22 - Tom Comerford (tafc2)
 
-**Check 1**: 2017-01-18 - Jared Jeyaretnam (jaj55@alumni.cam.ac.uk), **Check 2**: 2017-02-01 - Matthew Le Maitre (msl54@cam.ac.uk)
+**Check 1**: 2017-01-18 - Jared Jeyaretnam (jaj55@alumni.cam.ac.uk), **Check 2**: 2017-02-01 - Matthew Le Maitre (msl54)
 
 **Check 1**: 2018-01-30 - Jared Jeyaretnam (jaj55@alumni.cam.ac.uk), **Check 2**: 2018-02-07 - Fiona Coventry (fiona.coventry@cantab.net)
 
-**Check 1**: 2019-01-01 - Grace Exley (gae23@cam.ac.uk), **Check 2**: 2019-01-01 - Matthew Le Maitre (msl54@cam.ac.uk)
+**Check 1**: 2019-01-01 - Grace Exley (gae23), **Check 2**: 2019-01-01 - Matthew Le Maitre (msl54)
 
-**Check 1**: 2020-02-02 - Lucy Hart (ljfh2@cam.ac.uk), **Check 2**: 2020-02-03 - Beatrix Huissoon (beh37@cam.ac.uk)
+**Check 1**: 2020-02-02 - Lucy Hart (ljfh2), **Check 2**: 2020-02-03 - Beatrix Huissoon (beh37)
 
-**Check 1**: 2021-01-21 - Polly Hooton (prh43@cam.ac.uk), **Check 2**: 2021-01-22 - Conor Cafolla (ctc43@cam.ac.uk)
+**Check 1**: 2021-01-21 - Polly Hooton (prh43), **Check 2**: 2021-01-22 - Conor Cafolla (ctc43)
 
-**Check 1**: 2022-01-23 - Andrew Sellek (ads79@cam.ac.uk), **Check 2**: 2022-01-30 - Lavinia Finalde Delfini (lf465@cam.ac.uk)
+**Check 1**: 2022-01-23 - Andrew Sellek (ads79), **Check 2**: 2022-01-30 - Lavinia Finalde Delfini (lf465)
 
-**Check 1**: 2023-02-18 - Maggie Goulden (mcg58@cam.ac.uk), **Check 2**: 2023-02-18 - Peter Methley (pm631@cam.ac.uk)
+**Check 1**: 2023-02-18 - Maggie Goulden (mcg58), **Check 2**: 2023-02-18 - Peter Methley (pm631)
 
-**Check 1**: 2024-02-08 - John Leung (cfl35@cam.ac.uk), **Check 2**: 2024-02-15 - Lachlan Rooney (lgmr2@cam.ac.uk)
+**Check 1**: 2024-02-08 - John Leung (cfl35), **Check 2**: 2024-02-15 - Lachlan Rooney (lgmr2)
 
-**Check 1**: 2025-02-08 - Duncan Green (dg678@cam.ac.uk),  **Check 2**: 2025-02-08 - Lachlan Rooney (lgmr2@cam.ac.uk)
+**Check 1**: 2025-02-08 - Duncan Green (dg678),  **Check 2**: 2025-02-08 - Lachlan Rooney (lgmr2)
 
-**Check 1**: 2025-11-23 - Daniel Eaton (de354@cam.ac.uk), **Check 2**: 2025-11-29 - Duncan Green (dg678@cam.ac.uk)
+**Check 1**: 2025-11-23 - Daniel Eaton (de354), **Check 2**: 2025-11-29 - Duncan Green (dg678)
 
 **Check 1**: 2026-11-18 – Lauren Xiong (lx295), **Check 2**: 2026-11-19 - Celso (cel66) 
 

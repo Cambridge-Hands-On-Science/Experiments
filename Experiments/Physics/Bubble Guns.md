@@ -2,7 +2,7 @@
 
 **Bubbles** - Magical bubbles!!!
 
-Last initially checked on 2025-12-22 by Max Lian (bl573@cam.ac.uk) and on 2025-12-30 by Timothy Wong (chw55@cam.ac.uk) 
+Last initially checked on 2025-12-22 by Max Lian (bl573) and on 2025-12-30 by Timothy Wong (chw55) 
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -86,20 +86,20 @@ What colour are bubbles? Light reflects on the film, thickness of the water laye
 
 ## Risk Assessment Check History 
 
-**Check 1**: 2018-10-02 - Thomas Webster (tw432@alumni.cam.ac.uk), **Check 2**: 2018-12-12 - Matthew Le Maitre (msl54@cam.ac.uk)
+**Check 1**: 2018-10-02 - Thomas Webster (tw432@alumni.cam.ac.uk), **Check 2**: 2018-12-12 - Matthew Le Maitre (msl54)
 
-**Check 1**: 2020-02-03 - Jared Jeyaretnam (jaj55@alumni.cam.ac.uk), **Check 2**: 2020-02-03 - Beatrix Huissoon (beh37@cam.ac.uk)
+**Check 1**: 2020-02-03 - Jared Jeyaretnam (jaj55@alumni.cam.ac.uk), **Check 2**: 2020-02-03 - Beatrix Huissoon (beh37)
 
-**Check 1**: 2021-01-21 - Polly Hooton (prh43@cam.ac.uk), **Check 2**: 2021-01-22 - Holly Smith (hs606@cam.ac.uk)
+**Check 1**: 2021-01-21 - Polly Hooton (prh43), **Check 2**: 2021-01-22 - Holly Smith (hs606)
 
-**Check 1**: 2022-02-09 - Joshan Parmar (jp862@cam.ac.uk), **Check 2**: 2022-02-09 - Vanness Lai Wye Junn (vwjl2@cam.ac.uk)
+**Check 1**: 2022-02-09 - Joshan Parmar (jp862), **Check 2**: 2022-02-09 - Vanness Lai Wye Junn (vwjl2)
 
-**Check 1**: 2023-01-12 - Jamie Barrett (jb2369@cam.ac.uk), **Check 2**: 2023-01-13 - Johan Kidger (jpk51@cam.ac.uk)
+**Check 1**: 2023-01-12 - Jamie Barrett (jb2369), **Check 2**: 2023-01-13 - Johan Kidger (jpk51)
 
-**Check 1**: 2024-02-15 - Lauren Mason (llm34@cam.ac.uk), **Check 2**: 2024-02-15 - Lachlan Rooney (lgmr2@cam.ac.uk)
+**Check 1**: 2024-02-15 - Lauren Mason (llm34), **Check 2**: 2024-02-15 - Lachlan Rooney (lgmr2)
 
-**Check 1**: 2025-02-08 - Duncan Green (dg678@cam.ac.uk), **Check 2**: 2025-02-08  - Tara Doherty (ted37@cam.ac.uk)
+**Check 1**: 2025-02-08 - Duncan Green (dg678), **Check 2**: 2025-02-08  - Tara Doherty (ted37)
 
-**Check 1**: 2025-12-22 - Max Lian (bl573@cam.ac.uk), **Check 2**: 2025-12-30  - Timothy Wong (chw55@cam.ac.uk)
+**Check 1**: 2025-12-22 - Max Lian (bl573), **Check 2**: 2025-12-30  - Timothy Wong (chw55)
 
 

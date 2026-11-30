@@ -289,7 +289,7 @@ Call first aider to properly dress and sterilise wounds. Warn parents of the pos
 
 **Check 1**: 2024-02-14 - Margaret Johncock (mllyj2), **Check 2**: 2024-02-15 - Isobel Gilham (ig419)
 
-**Check 1**: 2025-01-01 - Chiara Delpiano-Cordeiro (cd796@cam.ac.uk), **Check 2**: 2025-01-12 - Margaret Johncock (mllyj2)
+**Check 1**: 2025-01-01 - Chiara Delpiano-Cordeiro (cd796), **Check 2**: 2025-01-12 - Margaret Johncock (mllyj2)
 
 **Check 1**: 2025-11-23 - Adam Carreyette (ac2736), 2025-11-23 - Chiara Delpiano-Cordeiro (cd796)
 

@@ -2,7 +2,7 @@
 
 **Find out how we can generate electricity from plants** - CBS Talk first given by Robin Horton in 2024
 
-Last initially checked on 2024-02-21 by Robin Horton (hh480@cam.ac.uk) and double-checked on 2024-02-22 by Chiara Delpiano-Cordeiro (cd796@cam.ac.uk)
+Last initially checked on 2024-02-21 by Robin Horton (hh480) and double-checked on 2024-02-22 by Chiara Delpiano-Cordeiro (cd796)
 
 **Frequency of use:** n/a
 
@@ -230,6 +230,6 @@ Electrons are really important to make food in plants! What else uses electrons?
 
 ## Risk Assessment Check History
 
-**Check 1**: 2024-02-21 - Robin Horton (hh480@cam.ac.uk), **Check 2**: 2024-02-22 - Chiara Delpiano-Cordeiro (cd796@cam.ac.uk),
+**Check 1**: 2024-02-21 - Robin Horton (hh480), **Check 2**: 2024-02-22 - Chiara Delpiano-Cordeiro (cd796),
 
 <!-- (duplicate as necessary) -->

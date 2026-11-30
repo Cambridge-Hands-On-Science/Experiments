@@ -2,7 +2,7 @@
 
 **Tree** - Tree? Tree!
 
-Last initially checked on 2026-11-08 by Isobel Gilham (ac2736@cam.ac.uk) and double-checked on 2026-11-08 by Olivia Duddy (ocd28)
+Last initially checked on 2026-11-08 by Isobel Gilham (ac2736) and double-checked on 2026-11-08 by Olivia Duddy (ocd28)
 
 ## Tags
 
@@ -234,35 +234,35 @@ In case of injury, call first aider.
 
 <br/>
 
-**Check 1**: 2012-01-17 - Michael Darling (md510@cam.ac.uk), **Check 2**: 2012-01-24 - Alex Davies (ad578@cam.ac.uk)
+**Check 1**: 2012-01-17 - Michael Darling (md510), **Check 2**: 2012-01-24 - Alex Davies (ad578)
 
-**Check 1**: 2012-12-28 - Beatrice Tyrrell (bet23@cam.ac.uk), **Check 2**: 2012-12-30 - Richard "Miffles" Mifsud (rwm41@cam.ac.uk)
+**Check 1**: 2012-12-28 - Beatrice Tyrrell (bet23), **Check 2**: 2012-12-30 - Richard "Miffles" Mifsud (rwm41)
 
-**Check 1**: 2013-12-26 - Richard "Miffles" Mifsud (rwm41@cam.ac.uk), **Check 2**: 2013-12-31 - Sarah Wiseman (sw628@cam.ac.uk)
+**Check 1**: 2013-12-26 - Richard "Miffles" Mifsud (rwm41), **Check 2**: 2013-12-31 - Sarah Wiseman (sw628)
 
-**Check 1**: 2015-01-09 - Kym Neil (kym.e.neil@gmail.com), **Check 2**: 2015-02-12 - Richard "Miffles" Mifsud (rwm41@cam.ac.uk)
+**Check 1**: 2015-01-09 - Kym Neil (kym.e.neil@gmail.com), **Check 2**: 2015-02-12 - Richard "Miffles" Mifsud (rwm41)
 
-**Check 1**: 2016-01-07 - Natalie Cree (nc434@cam.ac.uk), **Check 2**: 2016-01-31 - Charis Watkins (czrw2@cam.ac.uk)
+**Check 1**: 2016-01-07 - Natalie Cree (nc434), **Check 2**: 2016-01-31 - Charis Watkins (czrw2)
 
-**Check 1**: 2017-02-08 - Alfred Chia (ac939@cam.ac.uk), **Check 2**: 2017-02-09 - Matt Worssam (mdw47@cam.ac.uk)
+**Check 1**: 2017-02-08 - Alfred Chia (ac939), **Check 2**: 2017-02-09 - Matt Worssam (mdw47)
 
-**Check 1**: 2018-02-02 - Richard "Miffles" Mifsud (rwm41@cam.ac.uk), **Check 2**: 2018-02-07 - Sarah Wiseman (sw628@cam.ac.uk)
+**Check 1**: 2018-02-02 - Richard "Miffles" Mifsud (rwm41), **Check 2**: 2018-02-07 - Sarah Wiseman (sw628)
 
-**Check 1**: 2018-12-19 - Grace Exley (gae23@cam.ac.uk), **Check 2**: 2018-12-13 - Matthew Le Maitre (msl54@cam.ac.uk)
+**Check 1**: 2018-12-19 - Grace Exley (gae23), **Check 2**: 2018-12-13 - Matthew Le Maitre (msl54)
 
-**Check 1**: 2020-01-23 - Conor Cafolla (ctc43@cam.ac.uk), **Check 2**: 2020-01-23 - Holly Smith (hs606@cam.ac.uk)
+**Check 1**: 2020-01-23 - Conor Cafolla (ctc43), **Check 2**: 2020-01-23 - Holly Smith (hs606)
 
-**Check 1**: 2021-01-12 - Richard "Miffles" Mifsud (rwm41@cam.ac.uk), **Check 2**: 2021-01-12 - Conor Cafolla (ctc43@cam.ac.uk)
+**Check 1**: 2021-01-12 - Richard "Miffles" Mifsud (rwm41), **Check 2**: 2021-01-12 - Conor Cafolla (ctc43)
 
-**Check 1**: 2022-01-29 - Conor Cafolla (ctc43@cam.ac.uk), **Check 2**: 2022-01-30 - Peter Methley (pm631@cam.ac.uk)
+**Check 1**: 2022-01-29 - Conor Cafolla (ctc43), **Check 2**: 2022-01-30 - Peter Methley (pm631)
 
-**Check 1**: 2023-02-06 - Margaret Johncock (mllyj2@cam.ac.uk), **Check 2**: 2023-02-09 - John Leung (cfl35@cam.ac.uk)
+**Check 1**: 2023-02-06 - Margaret Johncock (mllyj2), **Check 2**: 2023-02-09 - John Leung (cfl35)
 
-**Check 1**: 2024-01-31 - Peter Methley (pm631@cam.ac.uk), **Check 2**: 2024-02-14 - Timothy Wong (chw55@cam.ac.uk)
+**Check 1**: 2024-01-31 - Peter Methley (pm631), **Check 2**: 2024-02-14 - Timothy Wong (chw55)
 
-**Check 1**: 2025-01-11 - Margaret Johncock (mllyj2@cam.ac.uk), **Check 2**: 2025-01-26 - Isobel Gilham (ig419@cam.ac.uk), **Check 3**: 2025-02-01 - Jessica Trevelyan (jet81@cam.ac.uk) 
+**Check 1**: 2025-01-11 - Margaret Johncock (mllyj2), **Check 2**: 2025-01-26 - Isobel Gilham (ig419), **Check 3**: 2025-02-01 - Jessica Trevelyan (jet81) 
 
-**Check 1**: 2025-11-23 - Adam Carreyette (ac2736@cam.ac.uk) , **Check 2** 2025-11-24 - Leah Helm (lkh53@cam.ac.uk)
+**Check 1**: 2025-11-23 - Adam Carreyette (ac2736) , **Check 2** 2025-11-24 - Leah Helm (lkh53)
 
-**Check 1**: 2026-11-08 - Isobel Gilham (ig419@cam.ac.uk) , **Check 2** 2026-11-08 - Olivia Duddy (ocd28)
+**Check 1**: 2026-11-08 - Isobel Gilham (ig419) , **Check 2** 2026-11-08 - Olivia Duddy (ocd28)
 

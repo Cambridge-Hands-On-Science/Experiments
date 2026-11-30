@@ -185,25 +185,25 @@ In case of contact, advise parents to take children to GP if illness develops.
 
 ## Risk Assessment Check History 
 
-**Check 1**: 2018-01-18 - Laura Wells (lbw28@cam.ac.uk), **Check 2**: 2018-02-06 - Andrew Sellek (ads79@cam.ac.uk)
+**Check 1**: 2018-01-18 - Laura Wells (lbw28), **Check 2**: 2018-02-06 - Andrew Sellek (ads79)
 
-**Check 1**: 2018-08-11 - Yaron Bernstein (yb258@cam.ac.uk), **Check 2**: 2018-08-11 - Matthew Le Maitre (msl54@cam.ac.uk)
+**Check 1**: 2018-08-11 - Yaron Bernstein (yb258), **Check 2**: 2018-08-11 - Matthew Le Maitre (msl54)
 
-**Check 1**: 2019-01-09 - Grace Exley (gae23@cam.ac.uk), **Check 2**: 2019-01-27 - Polly Hooton (prh43@cam.ac.uk)
+**Check 1**: 2019-01-09 - Grace Exley (gae23), **Check 2**: 2019-01-27 - Polly Hooton (prh43)
 
-**Check 1**: 2020-01-18 - Esmae Jemima Woods (ejw89@cam.ac.uk), **Check 2**: 2020-01-20 - Beatrix Huissoon (beh37@cam.ac.uk)
+**Check 1**: 2020-01-18 - Esmae Jemima Woods (ejw89), **Check 2**: 2020-01-20 - Beatrix Huissoon (beh37)
 
-**Check 1**: 2021-01-20 - Conor Cafolla (ctc43@cam.ac.uk), **Check 2**: 2021-01-20 - Polly Hooton (prh43@cam.ac.uk)
+**Check 1**: 2021-01-20 - Conor Cafolla (ctc43), **Check 2**: 2021-01-20 - Polly Hooton (prh43)
 
-**Check 1**: 2022-02-09 - Andrew Sellek (ads79@cam.ac.uk), **Check 2**: 2022-02-09 - Conor Cafolla (ctc43@cam.ac.uk)
+**Check 1**: 2022-02-09 - Andrew Sellek (ads79), **Check 2**: 2022-02-09 - Conor Cafolla (ctc43)
 
-**Check 1**: 2023-01-19 - Toni Renz (ir331@cam.ac.uk), **Check 2**: 2023-01-19 - Jamie Barrett (jb2369@cam.ac.uk)
+**Check 1**: 2023-01-19 - Toni Renz (ir331), **Check 2**: 2023-01-19 - Jamie Barrett (jb2369)
 
-**Check 1**: 2024-01-30 - Lauren Mason (llm34@cam.ac.uk), **Check 2**: 2024-02-15 - Margaret Johncock (mllyj2@cam.ac.uk)
+**Check 1**: 2024-01-30 - Lauren Mason (llm34), **Check 2**: 2024-02-15 - Margaret Johncock (mllyj2)
 
-**Check 1**: 2025-02-02 - Tara Doherty (ted37@cam.ac.uk),  **Check 2**: 2025-02-08 - Chiara Delpiano-Cordeiro (cd796@cam.ac.uk)
+**Check 1**: 2025-02-02 - Tara Doherty (ted37),  **Check 2**: 2025-02-08 - Chiara Delpiano-Cordeiro (cd796)
 
-**Check 1**: 2025-11-26 - Maisie Howard (mah253@cam.ac.uk), **Check 2**: 2025-11-29 - Daniel Eaton (de354@cam.ac.uk)
+**Check 1**: 2025-11-26 - Maisie Howard (mah253), **Check 2**: 2025-11-29 - Daniel Eaton (de354)
 
 **Check 1**: 2026-11-08 - Maisie Howard (mah253), **Check 2**: 2026-11-17 - Tara Doherty (ted37)
 

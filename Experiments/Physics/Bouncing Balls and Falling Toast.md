@@ -2,7 +2,7 @@
 
 **Looking at odd properties of bodies with spin.** - A selection of mechanics experiments which investigate the properties of bodies with added spin. From bouncing balls off walls to dropping toast from tables we find out the hidden influence of angular momentum and why it makes our carpet buttery. 
 
-Last initially checked on 2025-12-22 by Max Lian (bl573@cam.ac.uk) and double-checked on 2025-12-30 by Timothy Wong (chw55@cam.ac.uk)
+Last initially checked on 2025-12-22 by Max Lian (bl573) and double-checked on 2025-12-30 by Timothy Wong (chw55)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -147,23 +147,23 @@ Call a first aider in the event of an accient.
 
 ## Risk Assessment Check History 
 
-**Check 1**: 2013-01-08 - Ophelia Crawford (oc251@cam.ac.uk), **Check 2**: 2013-01-20 - Richard Hall (rjh216@cam.ac.uk)
+**Check 1**: 2013-01-08 - Ophelia Crawford (oc251), **Check 2**: 2013-01-20 - Richard Hall (rjh216)
 
 **Check 1**: 2018-07-22 - Thomas Webster (tw432@alumni.cam.ac.uk), **Check 2**: 2018-07-22 - Benjamin Akrill (bja32@alumni.cam.ac.uk)
 
-**Check 1**: 2018-12-13 - Grace Exley (gae23@cam.ac.uk), **Check 2**: 2018-12-12 - Matthew Le Maitre (msl54@cam.ac.uk)
+**Check 1**: 2018-12-13 - Grace Exley (gae23), **Check 2**: 2018-12-12 - Matthew Le Maitre (msl54)
 
-**Check 1**: 2020-01-30 - Conor Cafolla (ctc43@cam.ac.uk), **Check 2**: 2020-01-30 - Beatrix Huissoon (beh37@cam.ac.uk)
+**Check 1**: 2020-01-30 - Conor Cafolla (ctc43), **Check 2**: 2020-01-30 - Beatrix Huissoon (beh37)
 
-**Check 1**: 2021-01-12 - Matt Worssam (mdw47@cam.ac.uk), **Check 2**: 2021-01-20 - Polly Hooton (prh43@cam.ac.uk)
+**Check 1**: 2021-01-12 - Matt Worssam (mdw47), **Check 2**: 2021-01-20 - Polly Hooton (prh43)
 
-**Check 1**: 2022-02-05 - Andrew Sellek (ads79@cam.ac.uk), **Check 2**: 2022-02-09 - Maggie Goulden (mcg58@cam.ac.uk)
+**Check 1**: 2022-02-05 - Andrew Sellek (ads79), **Check 2**: 2022-02-09 - Maggie Goulden (mcg58)
 
-**Check 1**: 2023-02-18 - Maggie Goulden (mcg58@cam.ac.uk), **Check 2**: 2023-02-18 - Peter Methley (pm631@cam.ac.uk)
+**Check 1**: 2023-02-18 - Maggie Goulden (mcg58), **Check 2**: 2023-02-18 - Peter Methley (pm631)
 
-**Check 1**: 2024-02-15 - Chiara Delpiano-Cordeiro (cd796@cam.ac.uk), **Check 2**: 2024-02-15 - Lachlan Rooney (lgmr2@cam.ac.uk)
+**Check 1**: 2024-02-15 - Chiara Delpiano-Cordeiro (cd796), **Check 2**: 2024-02-15 - Lachlan Rooney (lgmr2)
 
-**Check 1**: 2025-02-07 - Duncan Green (dg678@cam.ac.uk), **Check 2**: 2025-02-08 - Asmita Niyogi (an637@cam.ac.uk)
+**Check 1**: 2025-02-07 - Duncan Green (dg678), **Check 2**: 2025-02-08 - Asmita Niyogi (an637)
 
-**Check 1**: 2025-12-22 - Max Lian (bl573@cam.ac.uk), **Check 2**: 2025-12-30 - Timothy Wong (chw55@cam.ac.uk)
+**Check 1**: 2025-12-22 - Max Lian (bl573), **Check 2**: 2025-12-30 - Timothy Wong (chw55)
 

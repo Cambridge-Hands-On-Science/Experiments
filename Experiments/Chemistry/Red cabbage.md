@@ -176,34 +176,34 @@ Call a first aider in case of injury. More severe burns may require hospital tre
 
 ## Risk Assessment Check History 
 
-**Check 1**: 2011-12-22 - Hannah Ford (hf257@cam.ac.uk), **Check 2**: 2012-01-20 - Catherine Collett (chc47@cam.ac.uk)
+**Check 1**: 2011-12-22 - Hannah Ford (hf257), **Check 2**: 2012-01-20 - Catherine Collett (chc47)
 
-**Check 1**: 2012-12-13 - Nunu Tao (nmt26@cam.ac.uk), **Check 2**: 2012-12-16 - Rachel Chapman (rc506@cam.ac.uk)
+**Check 1**: 2012-12-13 - Nunu Tao (nmt26), **Check 2**: 2012-12-16 - Rachel Chapman (rc506)
 
-**Check 1**: 2014-02-03 - Nunu Tao (nmt26@cam.ac.uk), **Check 2**: 2014-02-16 - Benjamin Lai (bl337@cam.ac.uk)
+**Check 1**: 2014-02-03 - Nunu Tao (nmt26), **Check 2**: 2014-02-16 - Benjamin Lai (bl337)
 
-**Check 1**: 2014-12-27 - Joseph Hooton (jh795@cam.ac.uk), **Check 2**: 2015-01-02 - Holly Davis (hd308@cam.ac.uk)
+**Check 1**: 2014-12-27 - Joseph Hooton (jh795), **Check 2**: 2015-01-02 - Holly Davis (hd308)
 
-**Check 1**: 2015-12-27 - Charis Watkins (czrw2@cam.ac.uk), **Check 2**: 2015-12-28 - Haydn James Lloyd (hjl43@cam.ac.uk)
+**Check 1**: 2015-12-27 - Charis Watkins (czrw2), **Check 2**: 2015-12-28 - Haydn James Lloyd (hjl43)
 
-**Check 1**: 2017-02-09 - Tim Morgan Boyd (tmb58@cam.ac.uk), **Check 2**: 2017-02-09 - Jared Jeyaretnam (jaj55@alumni.cam.ac.uk)
+**Check 1**: 2017-02-09 - Tim Morgan Boyd (tmb58), **Check 2**: 2017-02-09 - Jared Jeyaretnam (jaj55@alumni.cam.ac.uk)
 
-**Check 1**: 2018-01-17 - Georgia Harris (grh37@cam.ac.uk), **Check 2**: 2018-02-04 - Giedre Sirvinskaite (gs508@cam.ac.uk)
+**Check 1**: 2018-01-17 - Georgia Harris (grh37), **Check 2**: 2018-02-04 - Giedre Sirvinskaite (gs508)
 
-**Check 1**: 2019-01-07 - Polly Hooton (prh43@cam.ac.uk), **Check 2**: 2019-01-11 - Grace Exley (gae23@cam.ac.uk)
+**Check 1**: 2019-01-07 - Polly Hooton (prh43), **Check 2**: 2019-01-11 - Grace Exley (gae23)
 
-**Check 1**: 2020-01-07 - Holly Smith (hs606@cam.ac.uk), **Check 2**: 2020-01-10 - Esmae Jemima Woods (ejw89@cam.ac.uk)
+**Check 1**: 2020-01-07 - Holly Smith (hs606), **Check 2**: 2020-01-10 - Esmae Jemima Woods (ejw89)
 
-**Check 1**: 2020-12-27 - Esmae Jemima Woods (ejw89@cam.ac.uk), **Check 2**: 2021-01-17 - Andrew Sellek (ads79@cam.ac.uk)
+**Check 1**: 2020-12-27 - Esmae Jemima Woods (ejw89), **Check 2**: 2021-01-17 - Andrew Sellek (ads79)
 
-**Check 1**: 2022-01-23 - Margaret Johncock (mllyj2@cam.ac.uk), **Check 2**: 2022-01-29 - Conor Cafolla (ctc43@cam.ac.uk)
+**Check 1**: 2022-01-23 - Margaret Johncock (mllyj2), **Check 2**: 2022-01-29 - Conor Cafolla (ctc43)
 
-**Check 1**: 2023-01-19 - Joshua Wu (jw2311@cam.ac.uk), **Check 2**: 2023-01-20 - Jamie Barrett (jb2369@cam.ac.uk)
+**Check 1**: 2023-01-19 - Joshua Wu (jw2311), **Check 2**: 2023-01-20 - Jamie Barrett (jb2369)
 
-**Check 1**: 2023-12-31 - Andrew Marriott (asm206@cam.ac.uk), **Check 2**: 2024-01-12 - Asmita Niyogi (an637@cam.ac.uk)
+**Check 1**: 2023-12-31 - Andrew Marriott (asm206), **Check 2**: 2024-01-12 - Asmita Niyogi (an637)
 
-**Check 1**: 2024-12-19 - Asmita Niyogi (an637@cam.ac.uk), **Check 2**: 2024-12-20 - Andrew Marriott (asm206@cam.ac.uk)
+**Check 1**: 2024-12-19 - Asmita Niyogi (an637), **Check 2**: 2024-12-20 - Andrew Marriott (asm206)
 
-**Check 1**: 2025-11-27 - Asmita Niyogi (an637@cam.ac.uk), **Check 2**: 2025-11-29 - Jeremy Lee (rqjl2@cam.ac.uk)
+**Check 1**: 2025-11-27 - Asmita Niyogi (an637), **Check 2**: 2025-11-29 - Jeremy Lee (rqjl2)
 
 **Check 1**: 2026-11-08 - Daya Shergill (dks37), **Check 2**: 2026-11-08 - Millie Medwell (mem203)

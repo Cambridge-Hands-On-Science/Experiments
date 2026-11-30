@@ -2,7 +2,7 @@
 
 **A seismometer and lots of explanation** - Find out about the structure of the earth, and how we have found it out despite only digging down 0.2% of its depth.
 
-Last initially checked on 2025-11-23 by Isobel Gilham (ig419@cam.ac.uk) and double-checked on 
+Last initially checked on 2025-11-23 by Isobel Gilham (ig419) and double-checked on 
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -200,19 +200,19 @@ In case of injury call a first aider.
 
 ## Risk Assessment Check History 
 
-**Check 1**: 2020-02-05 - Sophie Miocevich (srm81@cam.ac.uk), **Check 2**: 2020-02-06 - Beatrix Huissoon (beh37@cam.ac.uk)
+**Check 1**: 2020-02-05 - Sophie Miocevich (srm81), **Check 2**: 2020-02-06 - Beatrix Huissoon (beh37)
 
-**Check 1**: 2021-01-21 - Polly Hooton (prh43@cam.ac.uk), **Check 2**: 2021-01-22 - Grace Exley (gae23@cam.ac.uk)
+**Check 1**: 2021-01-21 - Polly Hooton (prh43), **Check 2**: 2021-01-22 - Grace Exley (gae23)
 
-**Check 1**: 2022-02-09 - Sophie Miocevich (srm81@cam.ac.uk), **Check 2**: 2022-02-09 - Peter Methley (pm631@cam.ac.uk)
+**Check 1**: 2022-02-09 - Sophie Miocevich (srm81), **Check 2**: 2022-02-09 - Peter Methley (pm631)
 
-**Check 1**: 2023-02-15 - Emma Crickmore (elc75@cam.ac.uk), **Check 2**: 2023-02-18 - Asmita Niyogi (an637@cam.ac.uk)
+**Check 1**: 2023-02-15 - Emma Crickmore (elc75), **Check 2**: 2023-02-18 - Asmita Niyogi (an637)
 
-**Check 1**: 2024-01-31 - Peter Methley (pm631@cam.ac.uk), **Check 2**: 2024-02-01 - Margaret Johncock (mllyj2@cam.ac.uk) 
+**Check 1**: 2024-01-31 - Peter Methley (pm631), **Check 2**: 2024-02-01 - Margaret Johncock (mllyj2) 
 
-**Check 1**: 2025-02-08 - Peter Methley (pm631@cam.ac.uk), **Check 2**: 2025-02-08 - Timothy Wong (chw55@cam.ac.uk) 
+**Check 1**: 2025-02-08 - Peter Methley (pm631), **Check 2**: 2025-02-08 - Timothy Wong (chw55) 
 
-**Check 1**: 2025-11-23 - Isobel Gilham (ig419@cam.ac.uk), **Check 2**: 2025-11-29 - Jessica Trevelyan (jet81@cam.ac.uk)
+**Check 1**: 2025-11-23 - Isobel Gilham (ig419), **Check 2**: 2025-11-29 - Jessica Trevelyan (jet81)
 
 **Check 1**: 2026-11-19 - Zac Johnson (zlj20)
 

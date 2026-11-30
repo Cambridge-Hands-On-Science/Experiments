@@ -276,15 +276,15 @@ Summon first-aider in event of someone tripping and hurting themselves.
 
 ## Risk Assessment Check History
 
-**Check 1**: 2022-06-06 - Andrew Sellek (ads79@cam.ac.uk), **Check 2**: 22-06-09 - Emma Crickmore (elc75@cam.ac.uk)
+**Check 1**: 2022-06-06 - Andrew Sellek (ads79), **Check 2**: 22-06-09 - Emma Crickmore (elc75)
 
-**Check 1**: 2023-01-13 - Peter Methley (pm631@cam.ac.uk), **Check 2**: 2023-01-17 - Jamie Barrett (jb2369@cam.ac.uk)
+**Check 1**: 2023-01-13 - Peter Methley (pm631), **Check 2**: 2023-01-17 - Jamie Barrett (jb2369)
 
-**Check 1**: 2024-02-04 - Peter Methley (pm631@cam.ac.uk), **Check 2**: 2024-02-15 - Chiara Delpiano-Cordeiro (cd796@cam.ac.uk)
+**Check 1**: 2024-02-04 - Peter Methley (pm631), **Check 2**: 2024-02-15 - Chiara Delpiano-Cordeiro (cd796)
 
-**Check 1**: 2024-12-19 - Asmita Niyogi (an637@cam.ac.uk), **Check 2**: 2024-12-21 - Andrew Marriott (asm206@cam.ac.uk)
+**Check 1**: 2024-12-19 - Asmita Niyogi (an637), **Check 2**: 2024-12-21 - Andrew Marriott (asm206)
 
-**Check 1**: 2025-11-23 - Maisie Howard (mah253@cam.ac.uk), **Check 2**: 2025-11-27 - Asmita Niyogi (an637@cam.ac.uk)
+**Check 1**: 2025-11-23 - Maisie Howard (mah253), **Check 2**: 2025-11-27 - Asmita Niyogi (an637)
 
 **Check 1**: 2026-11-08 - Maisie Howard (mah253), **Check 2**: 2026-11-17 - Tara Doherty (ted37)
 

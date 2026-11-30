@@ -2,7 +2,7 @@
 
 **Using glow sticks to talk about chemical kinetics.** - What do glowsticks and locusts have in common? Watch what happens as we heat them up and cool them down - how long can you get your glowstick to glow? How fast can you make the locusts move?
 
-Last initially checked on 2026-01-08 by Andrew Marriott (asm206@cam.ac.uk) and double-checked on 2026-01-11 by Henry Warburton (hw653@acm.ac.uk)
+Last initially checked on 2026-01-08 by Andrew Marriott (asm206) and double-checked on 2026-01-11 by Henry Warburton (hw653@acm.ac.uk)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -215,33 +215,33 @@ Do not demonstrate if you find yourself to be allergic to locusts. Call a first 
 
 ## Risk Assessment Check History 
 
-**Check 1**: 2011-12-22 - Hannah Ford (hf257@cam.ac.uk), **Check 2**: 2012-01-20 - Catherine Collett (chc47@cam.ac.uk)
+**Check 1**: 2011-12-22 - Hannah Ford (hf257), **Check 2**: 2012-01-20 - Catherine Collett (chc47)
 
-**Check 1**: 2013-01-08 - Ophelia Crawford (oc251@cam.ac.uk), **Check 2**: 2013-01-16 - Alex Davies (ad578@cam.ac.uk)
+**Check 1**: 2013-01-08 - Ophelia Crawford (oc251), **Check 2**: 2013-01-16 - Alex Davies (ad578)
 
-**Check 1**: 2014-01-23 - Peter Maynes (peter.maynes@cantab.net), **Check 2**: 2014-01-25 - Nunu Tao (nmt26@cam.ac.uk)
+**Check 1**: 2014-01-23 - Peter Maynes (peter.maynes@cantab.net), **Check 2**: 2014-01-25 - Nunu Tao (nmt26)
 
-**Check 1**: 2014-12-27 - Joseph Hooton (jh795@cam.ac.uk), **Check 2**: 2015-01-07 - Tim Morgan Boyd (tmb58@cam.ac.uk)
+**Check 1**: 2014-12-27 - Joseph Hooton (jh795), **Check 2**: 2015-01-07 - Tim Morgan Boyd (tmb58)
 
-**Check 1**: 2015-12-28 - Haydn James Lloyd (hjl43@cam.ac.uk), **Check 2**: 2016-01-09 - Tim Morgan Boyd (tmb58@cam.ac.uk)
+**Check 1**: 2015-12-28 - Haydn James Lloyd (hjl43), **Check 2**: 2016-01-09 - Tim Morgan Boyd (tmb58)
 
-**Check 1**: 2017-01-25 - James Nicholas (james.nicholas@cantab.net), **Check 2**: 2017-02-09 - Tim Morgan Boyd (tmb58@cam.ac.uk)
+**Check 1**: 2017-01-25 - James Nicholas (james.nicholas@cantab.net), **Check 2**: 2017-02-09 - Tim Morgan Boyd (tmb58)
 
-**Check 1**: 2018-01-17 - Georgia Harris (grh37@cam.ac.uk), **Check 2**: 2018-02-04 - Giedre Sirvinskaite (gs508@cam.ac.uk)
+**Check 1**: 2018-01-17 - Georgia Harris (grh37), **Check 2**: 2018-02-04 - Giedre Sirvinskaite (gs508)
 
-**Check 1**: 2019-02-04 - Polly Hooton (prh43@cam.ac.uk), **Check 2**: 2019-02-05 - Josh Garfinkel (jlg70@cam.ac.uk)
+**Check 1**: 2019-02-04 - Polly Hooton (prh43), **Check 2**: 2019-02-05 - Josh Garfinkel (jlg70)
 
-**Check 1**: 2020-01-15 - Esmae Jemima Woods (ejw89@cam.ac.uk), **Check 2**: 2020-01-15 - Polly Hooton (prh43@cam.ac.uk)
+**Check 1**: 2020-01-15 - Esmae Jemima Woods (ejw89), **Check 2**: 2020-01-15 - Polly Hooton (prh43)
 
-**Check 1**: 2021-01-02 - Lucy Hart (ljfh2@cam.ac.uk), **Check 2**: 2021-01-03 - Esmae Jemima Woods (ejw89@cam.ac.uk)
+**Check 1**: 2021-01-02 - Lucy Hart (ljfh2), **Check 2**: 2021-01-03 - Esmae Jemima Woods (ejw89)
 
-**Check 1**: 2022-01-29 - Conor Cafolla (ctc43@cam.ac.uk), **Check 2**: 2022-01-31 - Jessica Trevelyan (jet81@cam.ac.uk)
+**Check 1**: 2022-01-29 - Conor Cafolla (ctc43), **Check 2**: 2022-01-31 - Jessica Trevelyan (jet81)
 
-**Check 1**: 2023-02-06 - Margaret Johncock (mllyj2@cam.ac.uk), **Check 2**: 2023-02-07 - Joshua Wu (jw2311@cam.ac.uk)
+**Check 1**: 2023-02-06 - Margaret Johncock (mllyj2), **Check 2**: 2023-02-07 - Joshua Wu (jw2311)
 
-**Check 1**: 2024-01-01 - Jessica Trevelyan (jet81@cam.ac.uk), **Check 2**: 2024-01-30 - Andrew Marriott (asm206@cam.ac.uk)
+**Check 1**: 2024-01-01 - Jessica Trevelyan (jet81), **Check 2**: 2024-01-30 - Andrew Marriott (asm206)
 
-**Check 1**: 2024-12-19 - Andrew Marriott (asm206@cam.ac.uk), **Check 2**: 2024-12-19 - Asmita Niyogi (an637@cam.ac.uk)
+**Check 1**: 2024-12-19 - Andrew Marriott (asm206), **Check 2**: 2024-12-19 - Asmita Niyogi (an637)
 
-**Check 1**: 2026-01-08 - Andrew Marriott (asm206@cam.ac.uk), **Check 2**: 2026-01-11 - Henry Warburton (hw653@cam.ac.uk)
+**Check 1**: 2026-01-08 - Andrew Marriott (asm206), **Check 2**: 2026-01-11 - Henry Warburton (hw653)
 

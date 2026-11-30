@@ -2,7 +2,7 @@
 
 **CBS Talk about carnivorous plants**
 
-Last initially checked on 2023-02-19 by Isaac Howell (ih393@cam.ac.uk) and double-checked on 2023-02-19 by John Leung (cfl35@cam.ac.uk)
+Last initially checked on 2023-02-19 by Isaac Howell (ih393) and double-checked on 2023-02-19 by John Leung (cfl35)
 
 **Frequency of use:** n/a
 
@@ -96,6 +96,6 @@ Questions
 
 ## Risk Assessment Check History
 
-**Check 1**: 2023-02-19 - Isaac Howell (ih393@cam.ac.uk), **Check 2**: 2023-02-19 - John Leung (cfl35@cam.ac.uk)
+**Check 1**: 2023-02-19 - Isaac Howell (ih393), **Check 2**: 2023-02-19 - John Leung (cfl35)
 
 <!-- (duplicate as necessary) -->

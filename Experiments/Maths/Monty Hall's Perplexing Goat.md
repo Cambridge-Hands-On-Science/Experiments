@@ -272,25 +272,25 @@ Call first aider in case of injury.
 
 ## Risk Assessment Check History 
 
-**Check 1**: 2018-01-12 - Josh Garfinkel (jlg70@cam.ac.uk), **Check 2**: 2018-01-18 - Jared Jeyaretnam (jaj55@alumni.cam.ac.uk)
+**Check 1**: 2018-01-12 - Josh Garfinkel (jlg70), **Check 2**: 2018-01-18 - Jared Jeyaretnam (jaj55@alumni.cam.ac.uk)
 
-**Check 1**: 2019-01-01 - Thomas Webster (tw432@alumni.cam.ac.uk), **Check 2**: 2019-01-31 - Conor Cafolla (ctc43@cam.ac.uk)
+**Check 1**: 2019-01-01 - Thomas Webster (tw432@alumni.cam.ac.uk), **Check 2**: 2019-01-31 - Conor Cafolla (ctc43)
 
-**Check 1**: 2019-01-31 - Conor Cafolla (ctc43@cam.ac.uk), **Check 2**: 2019-02-05 - Josh Garfinkel (jlg70@cam.ac.uk)
+**Check 1**: 2019-01-31 - Conor Cafolla (ctc43), **Check 2**: 2019-02-05 - Josh Garfinkel (jlg70)
 
-**Check 1**: 2020-01-07 - Matthew Le Maitre (msl54@cam.ac.uk), **Check 2**: 2020-01-27 - Beatrix Huissoon (beh37@cam.ac.uk)
+**Check 1**: 2020-01-07 - Matthew Le Maitre (msl54), **Check 2**: 2020-01-27 - Beatrix Huissoon (beh37)
 
-**Check 1**: 2021-01-20 - Conor Cafolla (ctc43@cam.ac.uk), **Check 2**: 2021-01-22 - Richard "Miffles" Mifsud (rwm41@cam.ac.uk)
+**Check 1**: 2021-01-20 - Conor Cafolla (ctc43), **Check 2**: 2021-01-22 - Richard "Miffles" Mifsud (rwm41)
 
-**Check 1**: 2022-02-09 - Joshan Parmar (jp862@cam.ac.uk), **Check 2**: 2022-02-09 - Maggie Goulden (mcg58@cam.ac.uk)
+**Check 1**: 2022-02-09 - Joshan Parmar (jp862), **Check 2**: 2022-02-09 - Maggie Goulden (mcg58)
 
-**Check 1**: 2023-02-15 - Emma Crickmore (elc75@cam.ac.uk), **Check 2**: 2023-02-16 - Lauren Mason (llm34@cam.ac.uk)
+**Check 1**: 2023-02-15 - Emma Crickmore (elc75), **Check 2**: 2023-02-16 - Lauren Mason (llm34)
 
-**Check 1**: 2024-02-15 - John Leung (cfl35@cam.ac.uk), **Check 2**: 2024-02-15 - Lauren Mason (llme34@cam.ac.uk)
+**Check 1**: 2024-02-15 - John Leung (cfl35), **Check 2**: 2024-02-15 - Lauren Mason (llme34)
 
-**Check 1**: 2024-12-29 - Asmita Niyogi (an637@cam.ac.uk), **Check 2**: 2025-01-26 - Margaret Johncock (mllyj2@cam.ac.uk)
+**Check 1**: 2024-12-29 - Asmita Niyogi (an637), **Check 2**: 2025-01-26 - Margaret Johncock (mllyj2)
 
-**Check 1**: 2025-11-29 - Charlie Harrison (cjh257@cam.ac.uk), **Check2**: 2025-11-29 - Evelyn Bassett (ejb228@cam.ac.uk)
+**Check 1**: 2025-11-29 - Charlie Harrison (cjh257), **Check2**: 2025-11-29 - Evelyn Bassett (ejb228)
 
 **Check 1**: 2026-11-14 - Maisie Howard (mah253)
 

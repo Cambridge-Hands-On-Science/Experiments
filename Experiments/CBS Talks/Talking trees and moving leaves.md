@@ -2,7 +2,7 @@
 
 **A peak into the secret world of plants!** - CBS Talk first given by Robin Scullion in 2025
 
-Last initially checked on 2025-03-19 by Robin Scullion (hh480@cam.ac.uk) and double-checked on 
+Last initially checked on 2025-03-19 by Robin Scullion (hh480) and double-checked on 
 
 **Frequency of use:** n/a
 
@@ -213,6 +213,6 @@ I hope next time you're walking through a forest looking at birds or squirrels y
 
 ## Risk Assessment Check History
 
-**Check 1**: 2025-03-19 - Robin Scullion (hh480@cam.ac.uk), **Check 2**: ,
+**Check 1**: 2025-03-19 - Robin Scullion (hh480), **Check 2**: ,
 
 <!-- (duplicate as necessary) -->

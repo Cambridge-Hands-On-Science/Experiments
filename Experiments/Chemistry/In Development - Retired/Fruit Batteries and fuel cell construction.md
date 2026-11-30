@@ -2,7 +2,7 @@
 
 **Use fruit to make a battery** - How does electricity work? Find out how using a fruit!
 
-Last initially checked on 2023-02-06 by Margaret Johncock (mllyj2@cam.ac.uk) and double-checked on 2023-02-07 by Joshua Wu (jw2311@cam.ac.uk)
+Last initially checked on 2023-02-06 by Margaret Johncock (mllyj2) and double-checked on 2023-02-07 by Joshua Wu (jw2311)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -117,20 +117,20 @@ In case of accident, wash the affected area with clean water.
 
 ## Risk Assessment Check History 
 
-**Check 1**: 2015-02-12 - Tim Morgan Boyd (tmb58@cam.ac.uk), **Check 2**: 2015-02-13 - Joseph Hooton (jh795@cam.ac.uk)
+**Check 1**: 2015-02-12 - Tim Morgan Boyd (tmb58), **Check 2**: 2015-02-13 - Joseph Hooton (jh795)
 
-**Check 1**: 2015-12-30 - Haydn James Lloyd (hjl43@cam.ac.uk), **Check 2**: 2016-01-20 - Tim Morgan Boyd (tmb58@cam.ac.uk)
+**Check 1**: 2015-12-30 - Haydn James Lloyd (hjl43), **Check 2**: 2016-01-20 - Tim Morgan Boyd (tmb58)
 
-**Check 1**: 2017-01-24 - James Nicholas (james.nicholas@cantab.net), **Check 2**: 2017-02-09 - Haydn James Lloyd (hjl43@cam.ac.uk)
+**Check 1**: 2017-01-24 - James Nicholas (james.nicholas@cantab.net), **Check 2**: 2017-02-09 - Haydn James Lloyd (hjl43)
 
-**Check 1**: 2018-02-03 - Jared Jeyaretnam (jaj55@alumni.cam.ac.uk), **Check 2**: 2018-02-04 - Giedre Sirvinskaite (gs508@cam.ac.uk)
+**Check 1**: 2018-02-03 - Jared Jeyaretnam (jaj55@alumni.cam.ac.uk), **Check 2**: 2018-02-04 - Giedre Sirvinskaite (gs508)
 
-**Check 1**: 2019-02-04 - Josh Garfinkel (jlg70@cam.ac.uk), **Check 2**: 2019-02-04 - Polly Hooton (prh43@cam.ac.uk)
+**Check 1**: 2019-02-04 - Josh Garfinkel (jlg70), **Check 2**: 2019-02-04 - Polly Hooton (prh43)
 
-**Check 1**: 2020-01-14 - Holly Smith (hs606@cam.ac.uk), **Check 2**: 2020-01-17 - Polly Hooton (prh43@cam.ac.uk)
+**Check 1**: 2020-01-14 - Holly Smith (hs606), **Check 2**: 2020-01-17 - Polly Hooton (prh43)
 
-**Check 1**: 2021-01-20 - Conor Cafolla (ctc43@cam.ac.uk), **Check 2**: 2021-01-20 - Andrew Sellek (ads79@cam.ac.uk)
+**Check 1**: 2021-01-20 - Conor Cafolla (ctc43), **Check 2**: 2021-01-20 - Andrew Sellek (ads79)
 
-**Check 1**: 2022-01-31 - Jessica Trevelyan (jet81@cam.ac.uk), **Check 2**: 2022-02-06 - Peter Methley (pm631@cam.ac.uk)
+**Check 1**: 2022-01-31 - Jessica Trevelyan (jet81), **Check 2**: 2022-02-06 - Peter Methley (pm631)
 
-**Check 1**: 2023-02-06 - Margaret Johncock (mllyj2@cam.ac.uk), **Check 2**: 2023-02-07 - Joshua Wu (jw2311@cam.ac.uk)
+**Check 1**: 2023-02-06 - Margaret Johncock (mllyj2), **Check 2**: 2023-02-07 - Joshua Wu (jw2311)

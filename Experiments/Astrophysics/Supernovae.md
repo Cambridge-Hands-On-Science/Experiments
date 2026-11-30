@@ -2,7 +2,7 @@
 
 **The biggest explosions in the universe create the building blocks for everything we see around us!**
 
-Last initially checked on 2026-10-xx by Daniel Eaton (de354@cam.ac.uk) and double-checked on  by
+Last initially checked on 2026-10-xx by Daniel Eaton (de354) and double-checked on  by
 
 ## Tags 
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -59,4 +59,4 @@ Last initially checked on 2026-10-xx by Daniel Eaton (de354@cam.ac.uk) and doubl
 
 ## Risk Assessment Check History 
 
-**Check 1**: 2026-10-xx - Daniel Eaton (de354@cam.ac.uk), **Check 2**:  -  ()
+**Check 1**: 2026-10-xx - Daniel Eaton (de354), **Check 2**:  -  ()

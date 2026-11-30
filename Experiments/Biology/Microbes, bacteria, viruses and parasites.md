@@ -4,7 +4,7 @@
 Now with added Covid-19!
 Use our cuddly poliovirus to learn how we can prevent and eradicate diseases!
 
-Last initially checked on 2026-11-8 by Aiden Blay (agb85@cam.ac.uk) and double-checked on 2026-11-08 by Jamie Gold (jag257@cam.ac.uk)
+Last initially checked on 2026-11-8 by Aiden Blay (agb85) and double-checked on 2026-11-08 by Jamie Gold (jag257)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -465,26 +465,26 @@ Call first aider in case of injury. If washing up liquid gets into an eye, demon
 
 ## Risk Assessment Check History 
 
-**Check 1**: 2012-01-17 - Michael Darling (md510@cam.ac.uk), **Check 2**: 2012-01-24 - Alex Davies (ad578@cam.ac.uk)
+**Check 1**: 2012-01-17 - Michael Darling (md510), **Check 2**: 2012-01-24 - Alex Davies (ad578)
 
-**Check 1**: 2012-12-28 - Beatrice Tyrrell (bet23@cam.ac.uk), **Check 2**: 2012-12-30 - Richard "Miffles" Mifsud (rwm41@cam.ac.uk)
+**Check 1**: 2012-12-28 - Beatrice Tyrrell (bet23), **Check 2**: 2012-12-30 - Richard "Miffles" Mifsud (rwm41)
 
-**Check 1**: 2019-01-20 - Matt Worssam (mdw47@cam.ac.uk), **Check 2**: 2019-01-23 - Amanda Buckingham (abb53@cam.ac.uk)
+**Check 1**: 2019-01-20 - Matt Worssam (mdw47), **Check 2**: 2019-01-23 - Amanda Buckingham (abb53)
 
-**Check 1**: 2020-01-24 - Polly Hooton (prh43@cam.ac.uk), **Check 2**: 2020-01-25 - Beatrix Huissoon (beh37@cam.ac.uk)
+**Check 1**: 2020-01-24 - Polly Hooton (prh43), **Check 2**: 2020-01-25 - Beatrix Huissoon (beh37)
 
-**Check 1**: 2021-01-12 - Richard "Miffles" Mifsud (rwm41@cam.ac.uk), **Check 2**: 2021-01-19 - Andrew Sellek (ads79@cam.ac.uk)
+**Check 1**: 2021-01-12 - Richard "Miffles" Mifsud (rwm41), **Check 2**: 2021-01-19 - Andrew Sellek (ads79)
 
-**Check 1**: 2022-02-01 - Andrew Sellek (ads79@cam.ac.uk), **Check 2**: 2021-02-09 - Sian Boughton (seb216@cam.ac.uk)
+**Check 1**: 2022-02-01 - Andrew Sellek (ads79), **Check 2**: 2021-02-09 - Sian Boughton (seb216)
 
-**Check 1**: 2023-01-22 - Jessica Trevelyan (jet81@cam.ac.uk), **Check 2**: 2023-02-10 - Amy Migunda (aom36@cam.ac.uk)
+**Check 1**: 2023-01-22 - Jessica Trevelyan (jet81), **Check 2**: 2023-02-10 - Amy Migunda (aom36)
 
-**Check 1**: 2024-02-04 - Peter Methley (pm631@cam.ac.uk), **Check 2**: 2024-02-15 - Isobel Gilham (ig419@cam.ac.uk)
+**Check 1**: 2024-02-04 - Peter Methley (pm631), **Check 2**: 2024-02-15 - Isobel Gilham (ig419)
 
-**Check 1**: 2025-01-26 - Isobel Gilham (ig419@cam.ac.uk), **Check 2**: 2025-02-08 - Smiley Chan (scc93@cam.ac.uk)
+**Check 1**: 2025-01-26 - Isobel Gilham (ig419), **Check 2**: 2025-02-08 - Smiley Chan (scc93)
 
-**Check 1**: 2025-11-23 - Jeovana Ip (jci25@cam.ac.uk) , **Check 2**: 2025-11-26 - Leah Helm (lkh53@cam.ac.uk)
+**Check 1**: 2025-11-23 - Jeovana Ip (jci25) , **Check 2**: 2025-11-26 - Leah Helm (lkh53)
 
-**Check 1**: 2026-11-08 - Aiden Blay (agb85@cam.ac.uk), **Check 2**: 2026-11-08 - Jamie Gold (jag257@cam.ac.uk)
+**Check 1**: 2026-11-08 - Aiden Blay (agb85), **Check 2**: 2026-11-08 - Jamie Gold (jag257)
 
 

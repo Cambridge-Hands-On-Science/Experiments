@@ -459,39 +459,39 @@ Call a first aider in the event of an accident.
 
 ## Risk Assessment Check History 
 
-**Check 1**: 2011-12-30 - Mark Durkee (mark.durkee@cantab.net), **Check 2**: 2012-01-14 - Aaron Barker (arb78@cam.ac.uk)
+**Check 1**: 2011-12-30 - Mark Durkee (mark.durkee@cantab.net), **Check 2**: 2012-01-14 - Aaron Barker (arb78)
 
-**Check 1**: 2013-01-08 - Ophelia Crawford (oc251@cam.ac.uk), **Check 2**: 2013-01-16 - Jachym Sykora (js973@cam.ac.uk)
+**Check 1**: 2013-01-08 - Ophelia Crawford (oc251), **Check 2**: 2013-01-16 - Jachym Sykora (js973)
 
-**Check 1**: 2014-01-09 - Joseph Hooton (jh795@cam.ac.uk), **Check 2**: 2014-01-17 - Zephyr Penoyre (jp576@cam.ac.uk)
+**Check 1**: 2014-01-09 - Joseph Hooton (jh795), **Check 2**: 2014-01-17 - Zephyr Penoyre (jp576)
 
-**Check 1**: 2015-01-02 - Richard "Miffles" Mifsud (rwm41@cam.ac.uk), **Check 2**: 2015-01-04 - Joseph Hooton (jh795@cam.ac.uk)
+**Check 1**: 2015-01-02 - Richard "Miffles" Mifsud (rwm41), **Check 2**: 2015-01-04 - Joseph Hooton (jh795)
 
-**Check 1**: 2015-12-27 - Charis Watkins (czrw2@cam.ac.uk), **Check 2**: 2016-01-03 - Andrei Ruskuc (ar720@cam.ac.uk)
+**Check 1**: 2015-12-27 - Charis Watkins (czrw2), **Check 2**: 2016-01-03 - Andrei Ruskuc (ar720)
 
-**Check 1**: 2016-12-28 - Andrei Ruskuc (ar720@cam.ac.uk), **Check 2**: 2017-01-25 - Benjamin Akrill (bja32@alumni.cam.ac.uk)
+**Check 1**: 2016-12-28 - Andrei Ruskuc (ar720), **Check 2**: 2017-01-25 - Benjamin Akrill (bja32@alumni.cam.ac.uk)
 
-**Check 1**: 2017-12-26 - Jared Jeyaretnam (jaj55@alumni.cam.ac.uk), **Check 2**: 2018-01-12 - Josh Garfinkel (jlg70@cam.ac.uk)
+**Check 1**: 2017-12-26 - Jared Jeyaretnam (jaj55@alumni.cam.ac.uk), **Check 2**: 2018-01-12 - Josh Garfinkel (jlg70)
 
 **Check 1**: 2018-02-06 - Fiona Coventry (fiona.coventry@cantab.net), **Check 2**: 2018-02-07 - Benjamin Akrill (bja32@alumni.cam.ac.uk)
 
-**Check 1**: 2018-12-12 - Grace Exley (gae23@cam.ac.uk), **Check 2**: 2018-12-12 - Matthew Le Maitre (msl54@cam.ac.uk)
+**Check 1**: 2018-12-12 - Grace Exley (gae23), **Check 2**: 2018-12-12 - Matthew Le Maitre (msl54)
 
-**Check 1**: 2020-01-15 - Beatrix Huissoon (beh37@cam.ac.uk), **Check 2**: 2020-01-15 - Esmae Jemima Woods (ejw89@cam.ac.uk)
+**Check 1**: 2020-01-15 - Beatrix Huissoon (beh37), **Check 2**: 2020-01-15 - Esmae Jemima Woods (ejw89)
 
-**Check 1**: 2020-01-24 - Jared Jeyaretnam (jaj55@alumni.cam.ac.uk), **Check 2**: 2020-01-27 - Polly Hooton (prh43@cam.ac.uk)
+**Check 1**: 2020-01-24 - Jared Jeyaretnam (jaj55@alumni.cam.ac.uk), **Check 2**: 2020-01-27 - Polly Hooton (prh43)
 
-**Check 1**: 2021-01-02 - Lucy Hart (ljfh2@cam.ac.uk), **Check 2**: 2021-01-19 - Andrew Sellek (ads79@cam.ac.uk)
+**Check 1**: 2021-01-02 - Lucy Hart (ljfh2), **Check 2**: 2021-01-19 - Andrew Sellek (ads79)
 
-**Check 1**: 2022-02-09 - Grace Exley (gae23@cam.ac.uk), **Check 2**: 2022-02-09 - Maggie Goulden (mcg58@cam.ac.uk)
+**Check 1**: 2022-02-09 - Grace Exley (gae23), **Check 2**: 2022-02-09 - Maggie Goulden (mcg58)
 
-**Check 1**: 2023-01-12 - Jamie Barrett (jb2369@cam.ac.uk), **Check 2**: 2023-01-12 - Jessica Trevelyan (jet81@cam.ac.uk)
+**Check 1**: 2023-01-12 - Jamie Barrett (jb2369), **Check 2**: 2023-01-12 - Jessica Trevelyan (jet81)
 
-**Check 1**: 2024-01-24 - Lauren Mason (llm34@cam.ac.uk), **Check 2**: 2024-02-15 - Asmita Niyogi (an637@cam.ac.uk)
+**Check 1**: 2024-01-24 - Lauren Mason (llm34), **Check 2**: 2024-02-15 - Asmita Niyogi (an637)
 
-**Check 1**: 2024-12-16 - John Leung (cfl35@cam.ac.uk), **Check 2**: 2024-12-19 - Andrew Marriott (asm206@cam.ac.uk)
+**Check 1**: 2024-12-16 - John Leung (cfl35), **Check 2**: 2024-12-19 - Andrew Marriott (asm206)
 
-**Check 1**: 2025-12-22 - Max Lian (bl573@cam.ac.uk), **Check 2**: 2025-12-30 - Timothy Wong (chw55@cam.ac.uk)
+**Check 1**: 2025-12-22 - Max Lian (bl573), **Check 2**: 2025-12-30 - Timothy Wong (chw55)
 
 **Check 1**: 2026-11-19 – Lauren Xiong (lx295), **Check 2**: 2026-11-19 - Jesse Luo (jl2491)
 

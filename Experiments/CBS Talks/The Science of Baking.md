@@ -2,7 +2,7 @@
 
 **CBS Talk to teach about the science behind baking**
 
-Last initially checked on 2023-02-17 by Elizabeth Brown (erb64@cam.ac.uk) and double-checked on 2023-02-19 by John Leung (cfl35@cam.ac.uk)
+Last initially checked on 2023-02-17 by Elizabeth Brown (erb64) and double-checked on 2023-02-19 by John Leung (cfl35)
 
 **Frequency of use:** n/a
 
@@ -97,6 +97,6 @@ Final product
 
 ## Risk Assessment Check History
 
-**Check 1**: 2023-02-17 - Elizabeth Brown (erb64@cam.ac.uk), **Check 2**: 2023-02-19 - John Leung (cfl35@cam.ac.uk)
+**Check 1**: 2023-02-17 - Elizabeth Brown (erb64), **Check 2**: 2023-02-19 - John Leung (cfl35)
 
 <!-- (duplicate as necessary) -->

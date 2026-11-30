@@ -2,7 +2,7 @@
 
 **Colourful chemical reactions** - 2024 CBS talk
 
-Last initially checked on 2024-02-18 by Jessica Trevelyan (jet81@cam.ac.uk) and double-checked on yyyy-mm-dd by Name (email@cam.ac.uk)
+Last initially checked on 2024-02-18 by Jessica Trevelyan (jet81) and double-checked on yyyy-mm-dd by Name (email)
 
 **Frequency of use:** n/a
 
@@ -375,6 +375,6 @@ Soak bank note in 1:1 mix of methanol and water. Burn over flame. The alcohol wi
 
 ## Risk Assessment Check History
 
-**Check 1**: 2024-02-18 - Jessica Trevelyan (jet81@cam.ac.uk), **Check 2**: yyyy-mm-dd - Name (email@cam.ac.uk)
+**Check 1**: 2024-02-18 - Jessica Trevelyan (jet81), **Check 2**: yyyy-mm-dd - Name (email)
 
 <!-- (duplicate as necessary) -->

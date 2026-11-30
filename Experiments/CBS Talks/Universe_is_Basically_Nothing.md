@@ -2,7 +2,7 @@
 
 **Talk about the different forces and particles present in the universe**
 
-Last initially checked on 2023-02-19 by Brintha Yasodaran (by277@cam.ac.uk) and double-checked on 2023-02-19 by John Leung (cfl35@cam.ac.uk)
+Last initially checked on 2023-02-19 by Brintha Yasodaran (by277) and double-checked on 2023-02-19 by John Leung (cfl35)
 
 **Frequency of use:** n/a
 
@@ -131,6 +131,6 @@ Part 2 involves placing foil cake cases onto the Van de Graaff and showing how t
 
 ## Risk Assessment Check History
 
-**Check 1**: 2023-02-19 - Brintha Yasodaran (by277@cam.ac.uk), **Check 2**: 2023-02-19 - John Leung (cfl35@cam.ac.uk)
+**Check 1**: 2023-02-19 - Brintha Yasodaran (by277), **Check 2**: 2023-02-19 - John Leung (cfl35)
 
 <!-- (duplicate as necessary) -->

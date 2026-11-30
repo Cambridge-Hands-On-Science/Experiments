@@ -2,7 +2,7 @@
 
 **Watching pendulum phase dynamics** - Different length pendulums swing at different frequencies - see pattern of waves develop as they come in and out of phase with each other.
 
-Last initially checked on 2026-11-19 by Celso (cel66@cam.ac.uk) and double-checked on 
+Last initially checked on 2026-11-19 by Celso (cel66) and double-checked on 
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -143,21 +143,21 @@ only wood that needs touching by volunteers is the pole used to set the pendulum
 
 ## Risk Assessment Check History 
 
-**Check 1**: 2018-08-06 - Jan B Mieszczak (jbm51@cam.ac.uk), **Check 2**: 2018-08-06 - Thomas Webster (tw432@alumni.cam.ac.uk)
+**Check 1**: 2018-08-06 - Jan B Mieszczak (jbm51), **Check 2**: 2018-08-06 - Thomas Webster (tw432@alumni.cam.ac.uk)
 
-**Check 1**: 2019-01-01 - Grace Exley (gae23@cam.ac.uk), **Check 2**: 2019-01-01 - Matthew Le Maitre (msl54@cam.ac.uk)
+**Check 1**: 2019-01-01 - Grace Exley (gae23), **Check 2**: 2019-01-01 - Matthew Le Maitre (msl54)
 
-**Check 1**: 2020-02-05 - Grace Exley (gae23@cam.ac.uk), **Check 2**: 2020-02-05 - Beatrix Huissoon (beh37@cam.ac.uk)
+**Check 1**: 2020-02-05 - Grace Exley (gae23), **Check 2**: 2020-02-05 - Beatrix Huissoon (beh37)
 
-**Check 1**: 2021-01-21 - Polly Hooton (prh43@cam.ac.uk), **Check 2**: 2021-01-22 - Grace Exley (gae23@cam.ac.uk)
+**Check 1**: 2021-01-21 - Polly Hooton (prh43), **Check 2**: 2021-01-22 - Grace Exley (gae23)
 
-**Check 1**: 2023-02-16 - Lauren Mason (llm34@cam.ac.uk), **Check 2**: 2023-02-17 - John Leung (cfl35@cam.ac.uk)
+**Check 1**: 2023-02-16 - Lauren Mason (llm34), **Check 2**: 2023-02-17 - John Leung (cfl35)
 
-**Check 1**: 2024-02-15 - John Leung (cfl35@cam.ac.uk), **Check 2**: 2024-02-15 - Isobel Gilham (ig419@cam.ac.uk)
+**Check 1**: 2024-02-15 - John Leung (cfl35), **Check 2**: 2024-02-15 - Isobel Gilham (ig419)
 
-**Check 1**: 2025-02-08 - John Leung (cfl35@cam.ac.uk), **Check 2**: 2025-02-08 - Chiara Delpiano-Cordeiro (cd796@cam.ac.uk)
+**Check 1**: 2025-02-08 - John Leung (cfl35), **Check 2**: 2025-02-08 - Chiara Delpiano-Cordeiro (cd796)
 
-**Check 1**: 2025-11-29 - Daniel Eaton (de354@cam.ac.uk), **Check 2**: 2026-01-12 - Duncan Green (dg678@cam.ac.uk)
+**Check 1**: 2025-11-29 - Daniel Eaton (de354), **Check 2**: 2026-01-12 - Duncan Green (dg678)
 
-**check1**: 2026-11-19 - Celso (cel66@cam.ac.uk), 
+**check1**: 2026-11-19 - Celso (cel66), 
 
