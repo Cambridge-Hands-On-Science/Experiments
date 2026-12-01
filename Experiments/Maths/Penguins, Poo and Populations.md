@@ -2,7 +2,7 @@
 
 **Counting when we can't count** - How can we count the number of penguins, there's far too many? Investigate several ecological techniques to use statistics to help us out. 
 
-Last initially checked on 2026-01-11 by Gemma Heinrich (gmh54) and double-checked on  by  ()
+Last initially checked on 2026-01-11 by Gemma Heinrich (gmh54) and double-checked on 2026-12-01 by Ben Laking (bl578)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -151,6 +151,6 @@ In case of licking, call first aider, or tell parent to contact GP if child feel
 
 **Check 1**: 2026-01-11 - Henry Warburton (hw653), **Check 2**: 2026-01-12 - Leah Helm (lkh53) 
 
-**Check 1**: 2026-11-19 - Gemma Heinrich (gmh54), **Check 2**:  -  (@cam.ac.uk) 
+**Check 1**: 2026-11-19 - Gemma Heinrich (gmh54), **Check 2**:  - Ben Laking (bl578) 
 
 
