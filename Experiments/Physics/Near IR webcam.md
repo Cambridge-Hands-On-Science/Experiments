@@ -136,7 +136,7 @@ In the event of broken glass, move public away and clear up mess carefully as so
 
 **Mitigation**: Do not allow children to touch lamps, do not place too near the darkroom wall, or any flammable object. Turn off between demonstrations.
 
-In the event of a burn call a first aider and make sure affected area is run under cold water for at least 20 minutes.
+In the event of a burn call a first aider and make sure affected area is run under cool (not cold) water for at least 20 minutes.
 
 **After Mitigation**: Likelihood: 2, Severity: 3, Overall: 6 (Medium)
 
