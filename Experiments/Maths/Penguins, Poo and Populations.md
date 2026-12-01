@@ -2,7 +2,7 @@
 
 **Counting when we can't count** - How can we count the number of penguins, there's far too many? Investigate several ecological techniques to use statistics to help us out. 
 
-Last initially checked on 2026-01-11 by Gemma Heinrich (gmh54) and double-checked on 2026-12-01 by Ben Laking (bl578)
+Last initially checked on 2026-11-01 by Gemma Heinrich (gmh54) and double-checked on 2026-12-01 by Ben Laking (bl578)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
