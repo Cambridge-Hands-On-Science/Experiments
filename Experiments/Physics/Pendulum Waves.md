@@ -127,7 +127,7 @@ only wood that needs touching by volunteers is the pole used to set the pendulum
 **After Mitigation**: Likelihood: 1, Severity: 3, Overall: 3 (Low)
 
 
-### **Hazard**: swinging Washers
+### **Hazard**: Swinging Washers
 
 **Description**: Getting hit in the face by swinging washers
 
@@ -137,7 +137,7 @@ only wood that needs touching by volunteers is the pole used to set the pendulum
 
 **Mitigation**: Tell people to stand back behind a tape line on the floor and dont let people swing the pendulums too high. 
 
-**After Mitigation**: Likelihood: 2, Severity: 2, Overall: 3 (medium)
+**After Mitigation**: Likelihood: 2, Severity: 2, Overall: 4 (medium)
 
 <br/>
 
