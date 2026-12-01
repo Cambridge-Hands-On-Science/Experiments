@@ -2,7 +2,7 @@
 
 **Bubbles** - Magical bubbles!!!
 
-Last initially checked on 2025-12-22 by Max Lian (bl573) and on 2025-12-30 by Timothy Wong (chw55) 
+Last initially checked on 2026-12-01 by Duncan Green (dg678) and double checked on 
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -102,4 +102,5 @@ What colour are bubbles? Light reflects on the film, thickness of the water laye
 
 **Check 1**: 2025-12-22 - Max Lian (bl573), **Check 2**: 2025-12-30  - Timothy Wong (chw55)
 
+**Check 1**: 2026-12-01 - Duncan Green (dg678)
 
