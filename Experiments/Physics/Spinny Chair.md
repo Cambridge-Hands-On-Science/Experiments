@@ -2,7 +2,8 @@
 
 **Use a freely spinning chair, some masses and a bicycle wheel to see some unintuitive physics.**
 
-Last initially checked on 2026-11-08 by Logan Ripley (lr654) and double-checked on 
+Last initially checked on 2026-11-08 by Logan Ripley (lr654) and double-checked on xxx
+
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
 

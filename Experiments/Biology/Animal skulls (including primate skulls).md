@@ -291,6 +291,6 @@ Call first aider to properly dress and sterilise wounds. Warn parents of the pos
 
 **Check 1**: 2025-01-01 - Chiara Delpiano-Cordeiro (cd796), **Check 2**: 2025-01-12 - Margaret Johncock (mllyj2)
 
-**Check 1**: 2025-11-23 - Adam Carreyette (ac2736), 2025-11-23 - Chiara Delpiano-Cordeiro (cd796)
+**Check 1**: 2025-11-23 - Adam Carreyette (ac2736), **Check 2**: 2025-11-23 - Chiara Delpiano-Cordeiro (cd796)
 
 **Check 1**: 2026-11-08 - Aiden Blay (agb85), **Check 2**: 2026-11-10 - Leah Helm (lkh53)

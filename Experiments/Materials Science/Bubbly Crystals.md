@@ -212,7 +212,6 @@ Carefully empty the tray and gas generator and dry with the paper towel provided
 **After Mitigation**: Likelihood: 1, Severity: 4, Overall: 4 (medium)
 
 <br/>
-<!-- End of hazard section. -->
 
 ### **Hazard**: Soapy water
 
@@ -273,6 +272,7 @@ Summon first-aider in event of someone tripping and hurting themselves.
 **After Mitigation**: Likelihood: 1, Severity: 5, Overall: 5 (medium)
 
 <br/>
+<!-- End of hazard section. -->
 
 ## Risk Assessment Check History
 
@@ -287,5 +287,3 @@ Summon first-aider in event of someone tripping and hurting themselves.
 **Check 1**: 2025-11-23 - Maisie Howard (mah253), **Check 2**: 2025-11-27 - Asmita Niyogi (an637)
 
 **Check 1**: 2026-11-08 - Maisie Howard (mah253), **Check 2**: 2026-11-17 - Tara Doherty (ted37)
-
-<!-- (duplicate as necessary) -->

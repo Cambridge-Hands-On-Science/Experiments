@@ -230,9 +230,8 @@ In case of injury, call first aider.
 **After Mitigation**: Likelihood: 2, Severity: 2, Overall: 4 (medium)
 
 <br/>
-### Risk Assessment Check History
 
-<br/>
+## Risk Assessment Check History
 
 **Check 1**: 2012-01-17 - Michael Darling (md510), **Check 2**: 2012-01-24 - Alex Davies (ad578)
 
