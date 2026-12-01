@@ -2,7 +2,7 @@
 
 **The maths of Dobble** - Introduction to axiomatic maths and projective geometry via the card game Dobble. Learn how to make your own Dobble decks by constructing the "axioms of Dobble" from the rules, then developing methods to build these.
 
-Last initially checked on 2026-11-13 by Henry Warburton (hw653) and double-checked on yyyy-mm-dd by Name (crsid)
+Last initially checked on 2026-11-13 by Henry Warburton (hw653) and double-checked on 2026-12-01 by Ben Laking (bl578)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -129,6 +129,6 @@ We can also show take theorems in projective geometry and find them in Dobble. F
 
 **Check 1**: 2026-01-11 - Henry Warburton (hw653), **Check 2**: 2026-01-12 - Leah Helm (lkh53)
 
-**Check 1**: 2026-11-13 - Henry Warburton (hw653), **Check 2**: yyyy-mm-dd - Name (crsid)
+**Check 1**: 2026-11-13 - Henry Warburton (hw653), **Check 2**: 2026-12-01 - Ben Laking (bl578)
 
 
