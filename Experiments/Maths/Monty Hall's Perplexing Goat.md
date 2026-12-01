@@ -2,7 +2,7 @@
 
 **A wonderful experiment of probability involving a cuddly goat called Bertrand, a couple of coins, three doors, and three boxes.** - A wonderful experiment of probability involving a cuddly goat called Bertrand, a couple of coins, three doors, and three boxes.
 
-Last initially checked on 2026-11-14 by Maisie Howard (mah253)
+Last initially checked on 2026-11-14 by Maisie Howard (mah253) and double checked on 2026-12-01 by Ben Laking (bl578)
  
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -257,7 +257,7 @@ Call first aider in case of injury.
 
 ### **Hazard**: Doors
 
-**Description**: Paper cuts from overexcited kids grabbing the doors quickly
+**Description**: Cuts from overexcited kids grabbing the doors quickly
 
 **Affected People**: Kids, but also anyone handling the doors
 
@@ -292,5 +292,5 @@ Call first aider in case of injury.
 
 **Check 1**: 2025-11-29 - Charlie Harrison (cjh257), **Check2**: 2025-11-29 - Evelyn Bassett (ejb228)
 
-**Check 1**: 2026-11-14 - Maisie Howard (mah253)
+**Check 1**: 2026-11-14 - Maisie Howard (mah253), **Check2**: 2026-12-01 - Ben Laking (bl578)
 
