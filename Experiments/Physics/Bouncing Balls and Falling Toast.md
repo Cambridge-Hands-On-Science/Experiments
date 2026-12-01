@@ -2,7 +2,7 @@
 
 **Looking at odd properties of bodies with spin.** - A selection of mechanics experiments which investigate the properties of bodies with added spin. From bouncing balls off walls to dropping toast from tables we find out the hidden influence of angular momentum and why it makes our carpet buttery. 
 
-Last initially checked on 2025-12-22 by Max Lian (bl573) and double-checked on 2025-12-30 by Timothy Wong (chw55)
+Last initially checked on 2026-12-01 by Duncan Green (dg678) and double-checked on 
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -79,7 +79,15 @@ Lots of ideas for this experiment came from Hugh Hunt's website. He has several 
 [http://www2.eng.cam.ac.uk/~hemh1/movies.htm#superballs](http://www2.eng.cam.ac.uk/~hemh1/movies.htm#superballs)
 
 ### Rattlebacks
-We have two Rattlebacks which currently live in here due to them not really fitting anywhere. If you're talking about angular momentum these are a very interesting thing to think about. Spin them in one direction and they act normally, in the opposite direction they stop and sometimes even reverse, the rattle is the way of conseving angular momentum but someone who knows more should improve this.
+We have two Rattlebacks which currently live in here due to them not really fitting anywhere. If you're talking about angular momentum these are a very interesting thing to think about. Spin them in one direction and they act normally, in the opposite direction they stop and sometimes even reverse, the rattle is the way of conserving angular momentum but someone who knows more should improve this.
+
+#### Some (rough) details that I still do not fully understand
+
+Objects have preferred axes they like to spin around (principal axes), this is quite intuitive if you think about trying to a spin a coin. It is relatively easy to spin it upright, a little less easy to spin it flat (spinning like a CD) and it is difficult to get it to spin along an arbitrary direction stably (as doing so is a mixture of these principal axes one takes over eventually). 
+
+The rattle back is an asymmetric flattened, elongated disk. Due to this, its principal axes are not what you would expect upon initial inspection. When you spin it flat, the small coupling between the other directions it can spin, pitching (rocking back and forth) and rolling, slowly transfer rotation from the flat spinning to the point it reverses. This does not only happen in one direction but usually the rattleback loses energy too fast to see any other reversals and it reverses more readily in one direction than the other. You can see this transfer of energy between rotation axes by giving the rattle back a little bit of roll or pitch rotation and see it transfer to the flat rotation.
+
+See also: tennis racket theorem. 
 
 <br/>
 
@@ -166,4 +174,6 @@ Call a first aider in the event of an accient.
 **Check 1**: 2025-02-07 - Duncan Green (dg678), **Check 2**: 2025-02-08 - Asmita Niyogi (an637)
 
 **Check 1**: 2025-12-22 - Max Lian (bl573), **Check 2**: 2025-12-30 - Timothy Wong (chw55)
+
+**Check 1**: 2026-12-01 - Duncan Green (dg678)
 
