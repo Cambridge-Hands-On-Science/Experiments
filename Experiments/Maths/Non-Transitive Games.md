@@ -2,7 +2,7 @@
 
 **What's the best option in games of chance?** - Some games really aren't fair. Even if your opponent knows your exact move you can still beat them. Explore some of these games and find out there might not be a sensible best choice.
 
-Last initially checked on 2026-11-19 by Gemma Heinrich (gmh54) and double-checked on  by  (@cam.ac.uk)
+Last initially checked on 2026-11-19 by Gemma Heinrich (gmh54) and double-checked on 2026-12-01 by Ben Laking (bl578)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -195,4 +195,4 @@ Call first aider in case of injury.
 
 **Check 1**: 2025-11-29 - Charlie Harrison (cjh257), **Check 2**: 2025-11-29 - Jesse Luo (jl2491)
 
-**Check 1**: 2026-11-19 - Gemma Heinrich (gmh54), **Check 2**: 
+**Check 1**: 2026-11-19 - Gemma Heinrich (gmh54), **Check 2**: 2026-12-01 - Ben Laking
