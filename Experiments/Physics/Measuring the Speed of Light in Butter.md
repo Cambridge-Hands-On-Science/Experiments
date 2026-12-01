@@ -2,7 +2,7 @@
 
 **Measure the speed of light** - Measure the speed of light using butter and a microwave!
 
-Last initially checked on 2025-11-29 by Teresa Chan (ytc43) and double-checked on 2026-01-04 by Timothy Wong (chw55)
+Last initially checked on 2026-12-01 by Ben Laking (bl578) and double-checked by 
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -118,3 +118,4 @@ Call first aider in case of injury.
 
 **Check 1**: 2025-11-29 - Teresa Chan (ytc43), **Check 2**: 2026-01-04 – Timothy Wong (chw55)
 
+**Check 1**: 2026-12-01 - Ben Laking (bl578), **Check 2**: 
