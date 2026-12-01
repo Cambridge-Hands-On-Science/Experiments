@@ -151,6 +151,6 @@ In case of licking, call first aider, or tell parent to contact GP if child feel
 
 **Check 1**: 2026-01-11 - Henry Warburton (hw653), **Check 2**: 2026-01-12 - Leah Helm (lkh53) 
 
-**Check 1**: 2026-11-19 - Gemma Heinrich (gmh54), **Check 2**: 2026-01-12 - Ben Laking (bl578) 
+**Check 1**: 2026-11-19 - Gemma Heinrich (gmh54), **Check 2**: 2026-12-01 - Ben Laking (bl578) 
 
 
