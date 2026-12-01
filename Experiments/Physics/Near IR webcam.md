@@ -2,7 +2,7 @@
 
 **Use a modified webcam to see into the near infrared.** - There's a whole spectra of light beyond the visible, why not see one side of it through a modified webcam?
 
-Last initially checked on 2026-11-22 by Chiara Delpiano-Cordeiro (cd796) and double-checked on 
+Last initially checked on 2026-11-22 by Chiara Delpiano-Cordeiro (cd796) and double-checked on 2026-12-01 by Ben Laking (bl578)
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
 
@@ -119,7 +119,8 @@ This experiment often links well if placed near UV or demonstrated as a pair. Yo
 **Before Mitigation**: Likelihood: 3, Severity: 3, Overall: 9 (High)
 
 **Mitigation**: Take reasonable level of care with lamps. Do not place near desk edge. Prevent children playing with lamps.
-Call first aider in case of injury
+
+In the event of broken glass, move public away and clear up mess carefully as soon as possible. In the event of injury, call first aider.
 
 **After Mitigation**: Likelihood: 2, Severity: 3, Overall: 6 (Medium)
 
@@ -135,7 +136,7 @@ Call first aider in case of injury
 
 **Mitigation**: Do not allow children to touch lamps, do not place too near the darkroom wall, or any flammable object. Turn off between demonstrations.
 
-In the event of broken glass, move public away and clear up mess carefully as soon as possible. In the event of injury, call first aider.
+In the event of a burn call a first aider and make sure affected area is run under cool (not cold) water for at least 20 minutes.
 
 **After Mitigation**: Likelihood: 2, Severity: 3, Overall: 6 (Medium)
 
@@ -247,7 +248,7 @@ Call first aider in case of injury
 
 **Check 1**: 2025-11-23 - Daniel Eaton (de354), **Check 2**: 2026-01-12 - Duncan Green (dg678)
 
-**Check 1**: 2026-11-22 - Chiara Delpiano-Cordeiro (cd796), **Check 2**: 
+**Check 1**: 2026-11-22 - Chiara Delpiano-Cordeiro (cd796), **Check 2**: 2026-12-01 - Ben Laking (bl578)
 
 
 

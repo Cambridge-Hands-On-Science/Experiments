@@ -2,7 +2,7 @@
 
 **Watching pendulum phase dynamics** - Different length pendulums swing at different frequencies - see pattern of waves develop as they come in and out of phase with each other.
 
-Last initially checked on 2026-11-19 by Celso (cel66) and double-checked on 
+Last initially checked on 2026-11-19 by Celso (cel66) and double-checked on 2026-12-01 by Ben Laking (bl578)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -70,7 +70,7 @@ In case of emergency contact a first aider.
 
 ### **Hazard**: String
 
-**Description**: Tangling and tripping in the string.
+**Description**: Tangling and tripping on the string.
 
 **Affected People**: Public
 
@@ -127,9 +127,9 @@ only wood that needs touching by volunteers is the pole used to set the pendulum
 **After Mitigation**: Likelihood: 1, Severity: 3, Overall: 3 (Low)
 
 
-### **Hazard**: swinging Washers
+### **Hazard**: Swinging Washers
 
-**Description**: getting hit in the face by swinging washers
+**Description**: Getting hit in the face by swinging washers
 
 **Affected People**: All (shorter people more so)
 
@@ -137,7 +137,7 @@ only wood that needs touching by volunteers is the pole used to set the pendulum
 
 **Mitigation**: Tell people to stand back behind a tape line on the floor and dont let people swing the pendulums too high. 
 
-**After Mitigation**: Likelihood: 2, Severity: 2, Overall: 3 (medium)
+**After Mitigation**: Likelihood: 2, Severity: 2, Overall: 4 (medium)
 
 <br/>
 
@@ -159,5 +159,5 @@ only wood that needs touching by volunteers is the pole used to set the pendulum
 
 **Check 1**: 2025-11-29 - Daniel Eaton (de354), **Check 2**: 2026-01-12 - Duncan Green (dg678)
 
-**check1**: 2026-11-19 - Celso (cel66), 
+**Check 1**: 2026-11-19 - Celso (cel66), **Check 2**: 2026-12-01 - Ben Laking (bl578)
 

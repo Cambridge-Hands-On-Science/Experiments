@@ -2,7 +2,7 @@
 
 **Using the refractive index of vegetable oil to make a glass bowl 'disappear'.** - Ordinary glass objects seem to disappear as you submerge them in a bath of oil. This experiment is spectacular and very messy!
 
-Last initially checked on 2026-11-22 by Chiara Delpiano-Cordeiro (cd796) and double-checked on 
+Last initially checked on 2026-11-22 by Chiara Delpiano-Cordeiro (cd796) and double-checked on 2026-12-01 by Ben Laking (bl578)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -96,7 +96,7 @@ Call a first aider in the case of an injury.
 
 ### **Hazard**: Pyrex Bowl
 
-**Description**: If the Pyrex bowls broke they would be sharp and could result in cuts.
+**Description**: If the Pyrex bowls broke the shards would be sharp and could result in cuts.
 
 **Affected People**: All
 
@@ -186,4 +186,4 @@ In the event that something is eaten, warn parents/relevant adult.
 
 **Check 1**: 2025-11-23 - Daniel Eaton (de354), **Check 2**: 2026-01-12 - Leah Helm (lkh53) 
 
-**Check 1**: 2026-11-22 - Chiara Delpiano-Cordeiro (cd796), **Check 2**: 
+**Check 1**: 2026-11-22 - Chiara Delpiano-Cordeiro (cd796), **Check 2**: 2026-12-01 - Ben Laking (bl578)

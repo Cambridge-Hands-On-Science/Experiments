@@ -2,7 +2,7 @@
 
 **What happens when we drop a magnet through a pipe?** - What happens when we drop a magnet through a pipe? Experiment with dropping them through perspex and metal pipes and see if there's any differences.
 
-Last initially checked on  2026-11-08 by Logan Ripley (lr654) and double checked on 
+Last initially checked on  2026-11-08 by Logan Ripley (lr654) and double-checked on 2026-12-01 by Ben Laking (bl578)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -132,7 +132,7 @@ Call first aider in case of injury.
 
 **Check 1**: 2025-11-29 - Duncan Green (dg678),  **Check 2**: 2025-11-30 - Maisie Howard (mah253)
 
-**Check 1**: 2026-11-08 - Logan Ripley (lr654),  **Check 2**: 
+**Check 1**: 2026-11-08 - Logan Ripley (lr654),  **Check 2**: 2026-12-01 - Ben laking (bl578)
 
 
 
