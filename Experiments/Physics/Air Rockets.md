@@ -2,7 +2,7 @@
 
 **Launching lemonade bottle air rockets along a rope** - 5, 4, 3, 2, 1, Lift Off! With a lemonade bottle and a bike pump, we'll show you how to make a rocket! How high can you get it to fly?
 
-Last initially checked on 2026-11-19 by Lauren Xiong (lx295) and double-checked on 
+Last initially checked on 2026-11-19 by Lauren Xiong (lx295) and double-checked on 2026-12-01 by Duncan Green (dg678)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -138,6 +138,6 @@ In the event of an accident call a first aider.
 
 **Check 1**: 2025-12-22 - Max Lian (bl573), **Check 2**: 2025-12-30 - Timothy Wong (chw55)
 
-**Check 1**: 2026-11-19 – Lauren Xiong (lx295)
+**Check 1**: 2026-11-19 – Lauren Xiong (lx295), **Check 2**: 2026-12-01 - Duncan Green (dg678)
 
 
