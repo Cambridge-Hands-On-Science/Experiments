@@ -10,12 +10,12 @@ import pandoc
 # %%
 # OPTIONS
 PRINT_TWO_SIDED = True  # Will make sure experiments always start on an even page
-PRINT_SPECIFIC_EXPERIMENTS = ["A Bug's Life", "Animal Cognition", "Animal skulls (including primate skulls)", "Arch Bridge", "Skeleton and bones", "Brain Model ft. Pipecleaner Neurons", "Bubbly crystals", "Buid a penguin", "Cantilever bridges", "Carbonated ocean", "Microbes, bacteria, viruses and parasites", "Electrolysis", "Exercise and Heart rate, Stethoscopes and Heart Model", "Exoplanets", "Hot air balloons", "Microscopes & Cells", "Mini explosions", "Organ vest", "Platonic solids", "Polarisation", "Red Cabbage", "Rocks and fossils", "Scale of the solar system", "Seeing Sound", "Spinny Chair", "Tree", "Vacuum Bazooka"]
+PRINT_SPECIFIC_EXPERIMENTS = ["A Bug's Life", "Animal Cognition", "Animal skulls (including primate skulls)", "Arch Bridge", "Skeleton and bones", "Brain Model ft. Pipecleaner Neurons", "Bubbly crystals", "Build a Penguin", "Cantilever bridges", "Carbonated ocean", "Microbes, bacteria, viruses and parasites", "Electrolysis", "Exercise and Heart rate, Stethoscopes and Heart Model", "Exoplanets", "Hot air balloons", "Microscopes & Cells", "Mini explosions", "Organ vest", "Platonic solids", "Polarisation", "Red Cabbage", "Rocks and fossils", "Scale of the solar system", "Seeing Sound", "Spinny Chair", "Tree", "Vacuum Bazooka"]
 
 
-OUTPUT_FILENAME = "winter_tour_2026.pdf"
-WRITE_OUTPUT_FILE = False
-DELETE_TEMP_DIRECTORY = False  # set False for debugging purposes. then delete it manually before running the code again
+OUTPUT_FILENAME = "winter_tour_2026_old.pdf"
+WRITE_OUTPUT_FILE = True
+DELETE_TEMP_DIRECTORY = True  # set False for debugging purposes. then delete it manually before running the code again
 
 # Hands-on (not demo) experiments we can do at CBS
 CBS_CONDITION = lambda tags: ("Minor repairs needed" in tags or "Active" in tags) and not "Talk" in tags

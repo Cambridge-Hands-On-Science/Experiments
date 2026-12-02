@@ -182,13 +182,13 @@ Also watch for things falling off Boris!
 
 **Check 1**: 2013-02-02 - Alex Davies (ad578), **Check 2**: 2013-01-24 - Jaimie Oldham (jlo40)
 
-**Check 1**: 2014-01-21 - Catherine Bi (catherine.bi), **Check 2**: 2014-01-26 - Sharmila Walters (sw632)
+**Check 1**: 2014-01-21 - Catherine Bi (catherine.bi@cantab.net), **Check 2**: 2014-01-26 - Sharmila Walters (sw632)
 
 **Check 1**: 2015-01-10 - Alisha Burman (arb95), **Check 2**: 2015-02-12 - Richard "Miffles" Mifsud (rwm41)
 
 **Check 1**: 2016-01-05 - Charlotte Attwood (ca402), **Check 2**: 2016-01-21 - Natalie Cree (nc434)
 
-**Check 1**: 2017-02-11 - Fiona Coventry (fiona.coventry), **Check 2**: 2017-02-12 - Andrew Sellek (ads79)
+**Check 1**: 2017-02-11 - Fiona Coventry (fiona.coventry@cantab.net), **Check 2**: 2017-02-12 - Andrew Sellek (ads79)
 
 **Check 1**: 2018-01-27 - Andrew Sellek (ads79), **Check 2**: 2018-01-27 - Matt Worssam (mdw47)
 

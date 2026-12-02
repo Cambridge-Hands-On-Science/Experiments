@@ -48,3 +48,14 @@ python printer_script.py
 ```
 sudo apt install wkhtmltopdf
 ```
+
+** 12/02/26 (Jesse): The old script seems to produce mangled PDFs sometimes which seems to be because the `PyPDF2` library is no longer well supported. I wrote a new version of the script which uses `pypdf` instead. The set up for this script is the same except when installing libraries, use the following command to install `pypdf` instead:
+
+```
+pip install pypdf pandoc tqdm pdfkit
+```
+
+and run with 
+```
+python new_printer_script.py
+```
