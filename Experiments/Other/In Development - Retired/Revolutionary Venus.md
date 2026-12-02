@@ -2,7 +2,7 @@
 
 **Discover how Galileo led to us placing the sun in the centre of the universe* - 
 
-Last initially checked on 2025-01-19 by Marin Lee (ml2072@cam.ac.uk) and double-checked on 2025-01-26 by Margaret Johncock (mllyj2@cam.ac.uk)
+Last initially checked on 2025-01-19 by Marin Lee (ml2072) and double-checked on 2025-01-26 by Margaret Johncock (mllyj2)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -162,4 +162,4 @@ The A and B alleles are codominant so both A and B antigens will be expressed on
 
 ## Risk Assessment Check History 
 
-**Check 1**: 2013-03-05 - Elizabeth Mooney (erm40@cam.ac.uk), **Check 2**: 2013-03-05 - Anna Hughes (aeh60@cam.ac.uk)
+**Check 1**: 2013-03-05 - Elizabeth Mooney (erm40), **Check 2**: 2013-03-05 - Anna Hughes (aeh60)
