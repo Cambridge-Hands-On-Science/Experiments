@@ -142,6 +142,7 @@ Mop up any spilt water as soon as possible. Call first aider in the event of an 
 **After Mitigation**: Likelihood: 1, Severity: 3, Overall: 3 (Low)
 
 <br/>
+
 ## Risk Assessment Check History 
 
 **Check 1**: 2015-12-27 - Sarah Wiseman (sw628), **Check 2**: 2016-02-11 - Charis Watkins (czrw2)

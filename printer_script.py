@@ -10,11 +10,12 @@ import pandoc
 # %%
 # OPTIONS
 PRINT_TWO_SIDED = True  # Will make sure experiments always start on an even page
-PRINT_SPECIFIC_EXPERIMENTS = ["A Bug's Life", "Animal Cognition", "Animal skulls (including primate skulls)", "Arch Bridge", "Skeleton and bones", "Brain Model ft. Pipecleaner Neurons", "Bubbly crystals", "Build a penguin", "Cantilever bridges", "Carbonated ocean", "Microbes, bacteria, viruses and parasites", "Electrolysis", "Exercise and Heart rate, Stethoscopes and Heart Model", "Exoplanets", "Hot air balloons", "Microscopes & Cells", "Mini explosions", "Organ vest", "Platonic solids", "Polarisation", "Red Cabbage", "Rocks and fossils", "Scale of the solar system", "Seeing Sound", "Spinny Chair", "Tree", "Vacuum Bazooka"]
+PRINT_SPECIFIC_EXPERIMENTS = ["A Bug's Life", "Animal Cognition", "Animal skulls (including primate skulls)", "Arch Bridge", "Skeleton and bones", "Brain Model ft. Pipecleaner Neurons", "Bubbly crystals", "Buid a penguin", "Cantilever bridges", "Carbonated ocean", "Microbes, bacteria, viruses and parasites", "Electrolysis", "Exercise and Heart rate, Stethoscopes and Heart Model", "Exoplanets", "Hot air balloons", "Microscopes & Cells", "Mini explosions", "Organ vest", "Platonic solids", "Polarisation", "Red Cabbage", "Rocks and fossils", "Scale of the solar system", "Seeing Sound", "Spinny Chair", "Tree", "Vacuum Bazooka"]
+
 
 OUTPUT_FILENAME = "winter_tour_2026.pdf"
-WRITE_OUTPUT_FILE = True
-DELETE_TEMP_DIRECTORY = True  # set False for debugging purposes. then delete it manually before running the code again
+WRITE_OUTPUT_FILE = False
+DELETE_TEMP_DIRECTORY = False  # set False for debugging purposes. then delete it manually before running the code again
 
 # Hands-on (not demo) experiments we can do at CBS
 CBS_CONDITION = lambda tags: ("Minor repairs needed" in tags or "Active" in tags) and not "Talk" in tags
@@ -156,12 +157,10 @@ for location, experiment in tqdm.tqdm(printer_experiments):
             },
         )
 
-    # except Exception as e:
-    #     errors.append(
-    #         f'The script encountered a {str(e).split(":")[2].strip()} when converting the risk assessment for the experiment {location[2][:-3]}. This is often caused by an image linked in the Markdown which does not exist or is not in the correct location. While there may still be a PDF output for this, you should check there are no errors and correct the risk assessment.'
-    #     )
     except Exception as e:
-        errors.append(str(e))
+        errors.append(
+            f'The script encountered a {str(e).split(":")[2].strip()} when converting the risk assessment for the experiment {location[2][:-3]}. This is often caused by an image linked in the Markdown which does not exist or is not in the correct location. While there may still be a PDF output for this, you should check there are no errors and correct the risk assessment.'
+        )
 ##    #delete the html files as we go, in case there is limited hard drive space
 ##    os.remove(f'temp/{location[2][:-3]}.html')
 

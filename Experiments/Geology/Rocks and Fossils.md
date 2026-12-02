@@ -2,7 +2,7 @@
 
 **A box of rocks and fossils** - Find out about explosive volcanoes, shiny crystals, and the exotic animals that lived hundreds of millions of years ago.
 
-Last initially checked on 19-11-2026 by Beth Crellin (bhc28) and double-checked on 29-11-2025 by Jessica Trevelyan (jet81). 
+Last initially checked on 2026-11-19 by Beth Crellin (bhc28) and double-checked on 29-11-2025 by Jessica Trevelyan (jet81). 
 
 ## Tags
 

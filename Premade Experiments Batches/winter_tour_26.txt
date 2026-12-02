@@ -1,4 +1,1 @@
 ["A Bug's Life", "Animal Cognition", "Animal skulls (including primate skulls)", "Arch Bridge", "Skeleton and bones", "Brain Model ft. Pipecleaner Neurons", "Bubbly crystals", "Build a penguin", "Cantilever bridges", "Carbonated ocean", "Microbes, bacteria, viruses and parasites", "Electrolysis", "Exercise and Heart rate, Stethoscopes and Heart Model", "Exoplanets", "Hot air balloons", "Microscopes & Cells", "Mini explosions", "Organ vest", "Platonic solids", "Polarisation", "Red Cabbage", "Rocks and fossils", "Scale of the solar system", "Seeing Sound", "Spinny Chair", "Tree", "Vacuum Bazooka"]
-
-Note that for whatever reason it seems that when you include Bubbly Crystals the entire PDF corrupts but it can be printed by itself and everything else without bubbly crystals also prints fine.
-
