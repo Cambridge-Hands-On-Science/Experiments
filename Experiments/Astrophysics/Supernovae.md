@@ -17,18 +17,25 @@ Last initially checked on 2026-12-04 by Daniel Eaton (de354) and double-checked 
 <br/>
 
 ## Equipment Needed 
-- Hoberman Sphere
+- Hoberman Sphere (kind of less important)
 - Two balls of the same size
-- One ball differently sized to other two
+- One ball differently sized to other two (either much larger or much smaller)
 
 <br/>
 
 ## Experiment Explanation 
 
-There are two ways for a supernova to occur: Type Ia and Core Collapse. Ia are (in my opinion) much more interesting but also much harder to explain - I will try to give a good explanation anyway.
+**Some background on stellar evolution:**
+During a star's lifetime, there is a fine balance between gravity trying to crush the star down due to its immense mass, and pressure resisting that crush due to the immense temperatures and densities inside them. All stars start their life by fusing Hydrogen into Helium in their cores. The energy released by this process provides an incredible amount of energy which we see as sun/star light, and pressure which resists the crush of gravity. This phase is known as the main sequence, and for a star like the sun it lasts for ~10 billion years (the sun is 4.5 billion years old, so it has ~5.5 billion years left in this phase), whereas stars much heavier than the sun may only spend 100 million years in the main sequence. 
 
-Type Ia:
-The real explanation: a type Ia supernova (SN Ia) is caused by a white dwarf accreting mass to beyond the Chandrasekhar limit (1.44 times the mass of the sun). White dwarfs are made of degenerate electron matter and atomic nuclei (mostly carbon and oxygen), and are supported by the electron degeneracy pressure. Beyond the Chandrasekhar limit, electron degeneracy is no longer enough to support the star's mass so it collapses. Fusion of C and O nuclei abruptly begins, and the energy released is enough to completely gravitationally unbind the white dwarf. As SNe Ia always explode at the Chandrasekhar mass, they go off with (approximately!) the same intrinsic luminosity, allowing us to infer their distances based on their apparent luminosity.
+Once it runs out of Hydrogen, the star swells in size and its surface cools, becoming a red giant. The core then begins to fuse Helium into Carbon and Oxygen. 
+- For stars like the Sun, the end of this phase is the final one of their life - once the Helium fuel is exhausted, the star swells further until the outer layers escape into interstellar space, leaving behind only the Carbon-Oxygen core. This is a white dwarf.
+  - You could use the Hoberman sphere here to show the expansion of the star as it evolves - a typical star expands by ~200x which is much more than this
+- For stars much heavier than the Sun (>8x the mass of the sun), the Carbon-Oxygen core begins to fuse into progressively heavier elements until reaching Iron. The Iron-56 nucleus is the most stable atomic nucleus to exist, meaning any further fusion absorbs energy rather than releasing it. Thus an Iron core is unable to provide any resistance against gravity and thus collapses. Through some complex nuclear reactions, the protons in the collapsed core are converted into neutrons and the core becomes a neutron star. The outer layers fall onto the core and rebound, being blasted out into interstellar space as a core-collapse supernova. The remaining neutron core is left behind as a neutron star.
+- -
+
+The first kind of supernova is a core collapse supernova as described above. After (briefly) explaining how it works, the best way to descro
+
 
 <br/>
 
