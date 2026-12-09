@@ -2,7 +2,7 @@
 
 **Make smoke rings and see how they form** - Experiments with smoke rings and tornado formation.
 
-Last initially checked on 2026-11-08 by Daniel Eaton (de354) and double-checked on  by  ()
+Last initially checked on 2026-11-08 by Daniel Eaton (de354) and double-checked on 2026-12-09 by Ben Laking (bl578).
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -212,6 +212,6 @@ Switch off power and call first aider in case of injury. In very poor visibility
 
 **Check 1**: 2025-11-29 - Daniel Eaton (de354), **Check 2**: 2026-01-12 - Maisie Howard (mah253)
 
-**Check 1**: 2026-11-08 - Daniel Eaton (de354), **Check 2**:
+**Check 1**: 2026-11-08 - Daniel Eaton (de354), **Check 2**: 2026-12-09 - Ben Laking (bl578)
 
 
