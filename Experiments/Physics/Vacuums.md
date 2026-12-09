@@ -2,7 +2,7 @@
 
 **Various demonstrations using a vacuum pump.** - The idea of a vaccum is very different to what we experience in everyday life, with some surprising consequences!
 
-Last initially checked on 2026-11-08 by Daniel Eaton (de354) and double-checked on  by
+Last initially checked on 2026-11-08 by Daniel Eaton (de354) and double-checked on 2026-12-09 by Ben Laking (bl578)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -106,7 +106,8 @@ In the event of an accident/adverse reaction call a first aider.
 
 **Before Mitigation**: Likelihood: 4, Severity: 3, Overall: 12 (High)
 
-**Mitigation**: Don't allow "tug of war" in a confined space/area with risk of bumping into sharp objects/other hazards, sometimes best to make both parties sit down first. If group is (showing signs of becoming) over excited best for demonstrator to hold one end of the chamber to maintain control
+**Mitigation**: Don't allow "tug of war" in a confined space/area with risk of bumping into sharp objects/other hazards, sometimes best to make both parties sit down first. If group is (showing signs of becoming) over excited best for demonstrator to hold one end of the chamber to maintain control.
+
 Call a first aider in the case of an injury.
 
 **After Mitigation**: Likelihood: 2, Severity: 2, Overall: 4 (Medium)
@@ -143,6 +144,6 @@ Call a first aider in the case of an injury.
 
 **Check 1**: 2025-02-08 - Duncan Green (dg678), **Check 2**: 2025-02-08 - Asmita Niyogi (an637)
 
-**Check 1**: 2026-11-08 - Daniel Eaton (de354), **Check 2**:
+**Check 1**: 2026-11-08 - Daniel Eaton (de354), **Check 2**: 2026-12-09 - Ben Laking (bl578)
 
 
