@@ -197,4 +197,4 @@ In case of burns, run affected area under tepid (not cold) water for 10 minutes.
 
 **Check 1**: 2025-11-29 - Teresa Chan (ytc43), **Check 2**: 2026-01-04 – Timothy Wong (chw55)
 
-**Check 1**: 2026-11-22 - Chiara Delpiano-Cordeiro (cd796), **Check 2**: 2026-12-09 - Ben Laking
+**Check 1**: 2026-11-22 - Chiara Delpiano-Cordeiro (cd796), **Check 2**: 2026-12-09 - Ben Laking (bl578)
