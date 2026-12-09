@@ -124,7 +124,7 @@ There is a real motor in the box too, which you can compare it to.
 
 **Before Mitigation**: Likelihood: 4, Severity: 3, Overall: 12 (High)
 
-**Mitigation**: Do not put too much current through a coil/wire: if it is getting hot, turn it down. Demonstrator to turn off power supply to motor when not in use.  If there is a burn, run under cool water for ten minutes. In the event of any injury, turn off electricity at mains, and call first aider.  In event of fire, follow procedure in venue RA (raise alarm, evacuate).
+**Mitigation**: Do not put too much current through a coil/wire: if it is getting hot, turn it down. Demonstrator to turn off power supply to motor when not in use.  If there is a burn, run under cool (not cold) water for ten minutes. In the event of any injury, turn off electricity at mains, and call first aider.  In event of fire, follow procedure in venue RA (raise alarm, evacuate).
 
 **After Mitigation**: Likelihood: 3, Severity: 2, Overall: 6 (Medium)
 
