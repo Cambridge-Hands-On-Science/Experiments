@@ -2,7 +2,7 @@
 
 **Demo of a flame tornado** - Watch a tornado form under the effects of moving air.
 
-Last initially checked on 2025-11-29 by Teresa Chan (ytc43) and double-checked on 2026-01-04 by Timothy Wong (chw55)
+Last initially checked on 2026-12-09 by Ben Laking (bl578) and double-checked on  by 
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -151,3 +151,5 @@ Smother any flames with the fire blanket. If fire spreads call 999. In case of b
 **Check 1**: 2025-02-08 - John Leung (cfl35), **Check 2**: 2025-02-08 - Chiara Delpiano-Cordeiro (cd796)
 
 **Check 1**: 2025-11-29 - Teresa Chan (ytc43), **Check 2**: 2026-01-04 – Timothy Wong (chw55)
+
+**Check 1**: 2026-12-09 - Ben Laking (bl578), **Check 2**: 
