@@ -2,7 +2,7 @@
 
 **Making electricity, and using it to spin a motor.** - Generate electricity and learn all about how it works!
 
-Last initially checked on 2026-11-08 by Chiara Delpiano-Cordeiro (cd796) and double-checked on 
+Last initially checked on 2026-11-08 by Chiara Delpiano-Cordeiro (cd796) and double-checked on 2026-12-09 by Ben Laking (bl578).
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -124,7 +124,7 @@ There is a real motor in the box too, which you can compare it to.
 
 **Before Mitigation**: Likelihood: 4, Severity: 3, Overall: 12 (High)
 
-**Mitigation**: Do not put too much current through a coil/wire: if it is getting hot, turn it down. Demonstrator to turn off power supply to motor when not in use.  If there is a burn, run under cold water for ten minutes. In the event of any injury, turn off electricity at mains, and call first aider.  In event of fire, follow procedure in venue RA (raise alarm, evacuate).
+**Mitigation**: Do not put too much current through a coil/wire: if it is getting hot, turn it down. Demonstrator to turn off power supply to motor when not in use.  If there is a burn, run under cool water for ten minutes. In the event of any injury, turn off electricity at mains, and call first aider.  In event of fire, follow procedure in venue RA (raise alarm, evacuate).
 
 **After Mitigation**: Likelihood: 3, Severity: 2, Overall: 6 (Medium)
 
@@ -232,4 +232,4 @@ There is a real motor in the box too, which you can compare it to.
 
 **Check 1**: 2025-11-23 - John Leung (cfl35), **Check 2**: 2025-11-23 - Daniel Eaton (de354)
 
-**Check 1**: 2026-11-08 - Chiara Delpiano-Cordeiro (cd796), **Check 2**: 
+**Check 1**: 2026-11-08 - Chiara Delpiano-Cordeiro (cd796), **Check 2**: 2026-12-09 - Ben Laking (bl578)
