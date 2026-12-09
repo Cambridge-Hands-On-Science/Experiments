@@ -2,7 +2,7 @@
 
 **Launching lemonade bottle water rockets with a foot pump.** - Try not to get wet as you fire water-powered rockets into the air. Who can shoot it the highest?
 
-Last initially checked on 2026-11-09 by Daniel Eaton (de354) and double-checked on by  ()
+Last initially checked on 2026-11-09 by Daniel Eaton (de354) and double-checked on 2026-12-09 by Ben Laking (bl578)
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
 
@@ -177,4 +177,4 @@ Call a first aider in the case of an injury.
 
 **Check 1**: 2025-11-29 - Daniel Eaton (de354), **Check 2**: 22026-01-12 - Jesse Luo (jl2491)
 
-**Check 1**: 2026-11-09 - Daniel Eaton (de354), **Check 2**: 
+**Check 1**: 2026-11-09 - Daniel Eaton (de354), **Check 2**: 2026-12-09 - Ben Laking (bl578)
