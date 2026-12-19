@@ -2,7 +2,7 @@
 
 **A seismometer and lots of explanation** - Find out about the structure of the earth, and how we have found it out despite only digging down 0.2% of its depth.
 
-Last initially checked on 2025-11-23 by Isobel Gilham (ig419) and double-checked on 
+Last initially checked on 2026-11-19 by Zac Johnson (zlj20) and double-checked on 
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -11,7 +11,7 @@ Last initially checked on 2025-11-23 by Isobel Gilham (ig419) and double-checked
 
 **Geology**
 
-**Active** (Experiment has working equipment at the time of last update, and is available for events.)
+**Broken** (Experiment currently does not have working equipment at the time of last update, and is not available for events.)
 
 **CHaOS+** (More complex explanations suitable for older children are available)
 
