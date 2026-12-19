@@ -2,7 +2,7 @@
 
 **Looking at odd properties of bodies with spin.** - A selection of mechanics experiments which investigate the properties of bodies with added spin. From bouncing balls off walls to dropping toast from tables we find out the hidden influence of angular momentum and why it makes our carpet buttery. 
 
-Last initially checked on 2026-12-01 by Duncan Green (dg678) and double-checked on 
+Last initially checked on 2026-12-01 by Duncan Green (dg678) and double-checked on 2026-12-19 by Daniel Eaton (de354)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -175,5 +175,5 @@ Call a first aider in the event of an accient.
 
 **Check 1**: 2025-12-22 - Max Lian (bl573), **Check 2**: 2025-12-30 - Timothy Wong (chw55)
 
-**Check 1**: 2026-12-01 - Duncan Green (dg678)
+**Check 1**: 2026-12-01 - Duncan Green (dg678), **Check 2**: 2026-12-19 - Daniel Eaton (de354)
 
