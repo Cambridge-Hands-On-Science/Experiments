@@ -2,7 +2,7 @@
 
 **What is the link between earthquakes and cello strings?** 
 
-Last initially checked on 2026-11-19 by Lauren Xiong (lx295) and double-checked on by 
+Last initially checked on 2026-11-19 by Lauren Xiong (lx295) and double-checked on 2026-12-19 by Daniel Eaton (de354)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -204,6 +204,6 @@ Call first aider in case of injury.
 
 **Check 1**: 2025-11-23 - Daniel Eaton (de354), **Check 2**: 2025-12-02 - Maisie Howard (mah253)
 
-**Check 1**: 2026-11-19 – Lauren Xiong (lx295)
+**Check 1**: 2026-11-19 – Lauren Xiong (lx295), **Check 2**: 2026-12-19 - Daniel Eaton (de354)
 
 
