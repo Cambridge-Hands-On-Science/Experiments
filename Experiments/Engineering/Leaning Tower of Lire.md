@@ -2,7 +2,7 @@
 
 **Balancing blocks on the edge** - Explore this famous block stacking problem and see how far you can build off the edge of a table. 
 
-Last initially checked on 2026-11-19 by Laura Irving (lhi21) and double-checked on by 
+Last initially checked on 2026-11-19 by Laura Irving (lhi21) and double-checked on by 2026-12-19 by Daniel Eaton (de354)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -30,13 +30,13 @@ If they've seen Cantilever they may try the cantilever solution, however the twi
 
 We'll now talk through some physics that we'll need to figure out how well we can do.
 
-Centre of Mass - We can view gravity as acting through one point of the block, we call this the CoM, if the block is uniform it'll be in the centre, sort of where you'd expect.
+Centre of Mass (CoM) - We can view gravity as acting through one point of the block, we call this the CoM, if the block is uniform it'll be in the centre, sort of where you'd expect.
 
 Try placing the block on the edge of the table and moving it's CoM around, where can it balance? You'll find that you can get out until the CoM is right on the edge but no further. This means for N=1 we've solved the problem! The answer is 1/2 (times the length of the block).
 
 Moments - A Moment is a turning force, this is what we get when the block is on the table. For a moment, we need a pivot. With one block our only pivot is the point on the edge of the table, friction holds the block enough so that what we experience here is just a turning force (initially you'll notice a slip later once it's started falling, see the falling toast experiment for more on this though). The forces are the gravitation acting through the CoM and a reaction force from the table supporting the brick.
 
-Levers - levers increase the force with distance. With moments we need to consider a levered force by multiplying the force by distance from the pivot. If the forces clockwise and counterclockwise (ccw) balance then there's no tip. If we have an unbalanced force twisting us into the table then it won't tip but we could extend further!
+Levers - levers increase the force with distance. With moments we need to consider a levered force by multiplying the force by distance from the pivot. If the forces clockwise and anticlockwise balance then there's no tip. If we have an unbalanced force twisting us into the table then it won't tip but we could extend further!
 
 So going for N=2 case now. We can keep extending like before but we need to decide which order is going to give us the best overhang. As we need to consider the CoM it would be better if there was the least total overhang, this means that the overhang between blocks on one layer and the one above should increase as we get higher up.
 
@@ -105,7 +105,7 @@ You can allow multiple blocks per level if you like, this copies cantilever brid
 
 **Description**: Possible splinters from the wooden blocks.
 
-**Affected People**: Demonstrator / Demonstratees
+**Affected People**: All
 
 **Before Mitigation**: Likelihood: 2, Severity: 2, Overall: 4 (Medium)
 
@@ -133,6 +133,6 @@ You can allow multiple blocks per level if you like, this copies cantilever brid
 
 **Check 1**: 2025-11-29 - Evelyn Jane Bassett (ejb228), **Check 2**: 2025-12-28 - Anna Ritschl Ebell (ar2182) 
 
-**Check 1**: 2026-11-19 - Laura Irving (lhi21), **Check 2**: 
+**Check 1**: 2026-11-19 - Laura Irving (lhi21), **Check 2**: 2026-12-19 - Daniel Eaton (de354)
 
 
