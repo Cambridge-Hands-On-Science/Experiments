@@ -2,7 +2,7 @@
 
 **Bubbles** - Magical bubbles!!!
 
-Last initially checked on 2026-12-01 by Duncan Green (dg678) and double checked on 
+Last initially checked on 2026-12-01 by Duncan Green (dg678) and double checked on 2026-12-19 by Daniel Eaton (de354)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -33,7 +33,7 @@ Last initially checked on 2026-12-01 by Duncan Green (dg678) and double checked 
 This experiment is designed to be a quick but attention grabbing experiment for drawing in crowds. There's currently little science involved but it can be linked to other bubble experiments.
 Firstly ask people what a bubble is? There are lots of things that might be said, however bubbles are a film of water with soap molecules on either side. 
 The hydrophilic head of soap faces into the water and hydrophobic towards air.
-Whats inside a bubble? In this case air, but can we get other fillings? CO_2 bubbles in drinks.
+What's inside a bubble? In this case air, but can we get other fillings? CO<sub>2<\sub> bubbles in drinks.
 What shape is a bubble? Sphere, are they always? What if bubbles meet, you can see this and there's square faces. If they're differently sized then the small one bulges into the big one. 
 Why do bubbles pop? Other than being poked or hitting the floor, do they pop? Try keeping them up by fanning them. Bubbles can also pop through evaporation of the water film.
 What colour are bubbles? Light reflects on the film, thickness of the water layer affects colour. You can also see reflections in them. 
@@ -86,9 +86,9 @@ What colour are bubbles? Light reflects on the film, thickness of the water laye
 
 ## Risk Assessment Check History 
 
-**Check 1**: 2018-10-02 - Thomas Webster (tw432@alumni.cam.ac.uk), **Check 2**: 2018-12-12 - Matthew Le Maitre (msl54)
+**Check 1**: 2018-10-02 - Thomas Webster (tw432), **Check 2**: 2018-12-12 - Matthew Le Maitre (msl54)
 
-**Check 1**: 2020-02-03 - Jared Jeyaretnam (jaj55@alumni.cam.ac.uk), **Check 2**: 2020-02-03 - Beatrix Huissoon (beh37)
+**Check 1**: 2020-02-03 - Jared Jeyaretnam (jaj55), **Check 2**: 2020-02-03 - Beatrix Huissoon (beh37)
 
 **Check 1**: 2021-01-21 - Polly Hooton (prh43), **Check 2**: 2021-01-22 - Holly Smith (hs606)
 
@@ -98,9 +98,9 @@ What colour are bubbles? Light reflects on the film, thickness of the water laye
 
 **Check 1**: 2024-02-15 - Lauren Mason (llm34), **Check 2**: 2024-02-15 - Lachlan Rooney (lgmr2)
 
-**Check 1**: 2025-02-08 - Duncan Green (dg678), **Check 2**: 2025-02-08  - Tara Doherty (ted37)
+**Check 1**: 2025-02-08 - Duncan Green (dg678), **Check 2**: 2025-02-08 - Tara Doherty (ted37)
 
-**Check 1**: 2025-12-22 - Max Lian (bl573), **Check 2**: 2025-12-30  - Timothy Wong (chw55)
+**Check 1**: 2025-12-22 - Max Lian (bl573), **Check 2**: 2025-12-30 - Timothy Wong (chw55)
 
-**Check 1**: 2026-12-01 - Duncan Green (dg678)
+**Check 1**: 2026-12-01 - Duncan Green (dg678), **Check 2**: 2026-12-19 - Daniel Eaton (de354)
 
