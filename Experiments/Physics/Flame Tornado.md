@@ -2,7 +2,7 @@
 
 **Demo of a flame tornado** - Watch a tornado form under the effects of moving air.
 
-Last initially checked on 2026-12-09 by Ben Laking (bl578) and double-checked on  by 
+Last initially checked on 2026-12-09 by Ben Laking (bl578) and double-checked on 2026-12-19 by Daniel Eaton (de354)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -134,9 +134,9 @@ Smother any flames with the fire blanket. If fire spreads call 999. In case of b
 
 **Check 1**: 2016-01-03 - Andrei Ruskuc (ar720), **Check 2**: 2016-01-17 - Frances Victoria Western (fvw22)
 
-**Check 1**: 2016-12-28 - Andrei Ruskuc (ar720), **Check 2**: 2017-01-29 - Benjamin Akrill (bja32@alumni.cam.ac.uk)
+**Check 1**: 2016-12-28 - Andrei Ruskuc (ar720), **Check 2**: 2017-01-29 - Benjamin Akrill (bja32)
 
-**Check 1**: 2019-01-01 - Thomas Webster (tw432@alumni.cam.ac.uk), **Check 2**: 2018-12-12 - Matthew Le Maitre (msl54)
+**Check 1**: 2019-01-01 - Thomas Webster (tw432), **Check 2**: 2018-12-12 - Matthew Le Maitre (msl54)
 
 **Check 1**: 2020-02-05 - Conor Cafolla (ctc43), **Check 2**: 2020-02-05 - Beatrix Huissoon (beh37)
 
@@ -150,6 +150,6 @@ Smother any flames with the fire blanket. If fire spreads call 999. In case of b
 
 **Check 1**: 2025-02-08 - John Leung (cfl35), **Check 2**: 2025-02-08 - Chiara Delpiano-Cordeiro (cd796)
 
-**Check 1**: 2025-11-29 - Teresa Chan (ytc43), **Check 2**: 2026-01-04 – Timothy Wong (chw55)
+**Check 1**: 2025-11-29 - Teresa Chan (ytc43), **Check 2**: 2026-01-04 - Timothy Wong (chw55)
 
-**Check 1**: 2026-12-09 - Ben Laking (bl578), **Check 2**: 
+**Check 1**: 2026-12-09 - Ben Laking (bl578), **Check 2**: 2026-12-19 - Daniel Eaton (de354)
