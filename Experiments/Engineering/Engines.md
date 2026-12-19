@@ -2,7 +2,7 @@
 
 **What are the different types of engine, and how do they work?** - Have you ever wondered what an engine is? Learn about how various types of engines work from the ubiquitous Internal Combustion Engine found in almost every car ever made to a small engine which runs on nothing but hot water!
 
-Last initially checked on 2026-11-19 by Laura Irving (lhi21) and double-checked on by 
+Last initially checked on 2026-11-19 by Laura Irving (lhi21) and double-checked on by 2026-12-19 by Daniel Eaton (de354)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -44,7 +44,7 @@ Examples of engines are:
  - Internal Combustion Engine
  - Stirling Engine
 
-Excluding the Electric motor, all the above are heat engines: they use heat energy as their input. Obviously this energy usually comes from burning something, but thermodynamically the input to the engines is heat. It is worth noting that the jet engine is also, strictly speaking, an type of internal combustion engine. Similarly it is worth noting that the steam engine and the stirling engine are examples of external combustion engines.
+Excluding the Electric motor, all the above are heat engines: they use heat energy as their input. Obviously this energy usually comes from burning something, but thermodynamically the input to the engines is heat. It is worth noting that the jet engine is also, strictly speaking, a type of internal combustion engine. Similarly it is worth noting that the steam engine and the stirling engine are examples of external combustion engines.
 
 The Stirling Engine is the best one to demonstrate because it best exemplifies the idea of a thermodynamic cycle and gives a real-life demonstration of an engine in action. The Internal Combustion Engine and the Jet Engine models are just models and a lot of children can’t see past the fact that a battery and an electric motor are what is making them turn. However, if there is time left after the Stirling Engine demonstration, feel free to move on to the others if you have time.
 
@@ -74,7 +74,7 @@ Isothermal Compression:
 The glass piston now moves down and compresses the gas. The black piston stays still so the gas continues to lose heat at the cold space.
 
 The cycle repeats:
-Now we are back where we started but in getting back to where we started we made the wheel spin! Now the cycle will continue over and over again until we run out of heat. 
+Now we are back where we started but in getting there we made the wheel spin! Now the cycle will continue over and over again until we run out of heat. 
 This is the really important point to stress: by doing those four thermodynamic processes we extracted some mechanical energy! 
 
 Note here that these processes have to happen in this order hence why the wheel only spins one way. 
@@ -99,11 +99,11 @@ Side Note: The model can be switched off and on such that it gets out of sync wi
 
 ### Jet Engine
 
-As of this update, the Jet Engine model does not have a battery, however the key features of the model are visible- you just have to turn the fan yourself!
+As of this update, the Jet Engine model does not have a battery, however the key features of the model are visible - you just have to turn the fan yourself!
 
 Turbofan engines (like our model) are an extension of turbojet engines (developed by Whittle in Cambridge! The Whittle lab is named after him). Turbojet engines work by drawing air into the front of the engine, mixing it with fuel and then burning the fuel. This increases the temperature and pressure of the gases in the combustion chamber, so when they are let out of the exhaust they are moving much faster than they were at inlet to the engine. The important thing here is that there has been an increase in the air momentum in the direction opposite to the aircraft travel- which produces a force on the engine. I explained this by getting the kids to think about the force they experience when shooting a bow and arrow.
 
-Turbojet engines are inefficent- the speed of the exhaust is very high and most of the energy contained within the exhaust is lost. Therefore turbofan engines were developed to improve efficiency. To reduce the kinetic energy left in the exhaust jet, more air should be accelerated to a lower speed (thrust is proportional to both mass flow rate and change in velocity, but kinetic energy wasted in exhaust is proportional to mass flow rate and change in velocity<sup>2</sup>, so more mass accelerated less is better). This is done by using a big fan on the front of the engine - we can control quite precisly how much the air is accelerated using this fan. This big fan needs lots of energy to turn- so we use a central mass flow which passes through a combustion chamber and then some turbines which spin the big fan.
+Turbojet engines are inefficient - the speed of the exhaust is very high and most of the energy contained within the exhaust is lost. Therefore turbofan engines were developed to improve efficiency. To reduce the kinetic energy left in the exhaust jet, more air should be accelerated to a lower speed (thrust is proportional to both mass flow rate and change in velocity, but kinetic energy wasted in exhaust is proportional to mass flow rate and change in velocity<sup>2</sup>, so more mass accelerated less is better). This is done by using a big fan on the front of the engine - we can control quite precisely how much the air is accelerated using this fan. This big fan needs lots of energy to turn - so we use a central mass flow which passes through a combustion chamber and then some turbines which spin the big fan.
 
 ### More Talking Points
 
@@ -211,7 +211,7 @@ How can we make jet engines more environemtally friendly? (It is very difficult 
 
 **Check 1**: 2025-11-29 - Evelyn Bassett (ejb228), **Check 2**: 2025-11-29 - Daniel Eaton (de354)
 
-**Check 1**: 2026-11-19 - Laura Irving (lhi21), **Check 2**: 
+**Check 1**: 2026-11-19 - Laura Irving (lhi21), **Check 2**: 2026-12-19 - Daniel Eaton (de354)
 
 
 
