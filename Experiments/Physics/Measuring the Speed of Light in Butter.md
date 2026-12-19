@@ -2,7 +2,7 @@
 
 **Measure the speed of light** - Measure the speed of light using butter and a microwave!
 
-Last initially checked on 2026-12-01 by Ben Laking (bl578) and double-checked by 
+Last initially checked on 2026-12-01 by Ben Laking (bl578) and double-checked on 2026-12-19 by Daniel Eaton (de354)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -104,7 +104,7 @@ Call first aider in case of injury.
 
 ## Risk Assessment Check History 
 
-**Check 1**: 2019-12-26 - Thomas Webster (tw432@alumni.cam.ac.uk), **Check 2**: 2020-01-20 - Beatrix Huissoon (beh37)
+**Check 1**: 2019-12-26 - Thomas Webster (tw432), **Check 2**: 2020-01-20 - Beatrix Huissoon (beh37)
 
 **Check 1**: 2021-01-21 - Polly Hooton (prh43), **Check 2**: 2021-01-22 - Grace Exley (gae23)
 
@@ -116,6 +116,6 @@ Call first aider in case of injury.
 
 **Check 1**: 2025-02-08 - Chiara Delpiano-Cordeiro (cd796),  **Check 2**: 2025-02-08 - Tara Doherty (ted37)
 
-**Check 1**: 2025-11-29 - Teresa Chan (ytc43), **Check 2**: 2026-01-04 – Timothy Wong (chw55)
+**Check 1**: 2025-11-29 - Teresa Chan (ytc43), **Check 2**: 2026-01-04 - Timothy Wong (chw55)
 
-**Check 1**: 2026-12-01 - Ben Laking (bl578), **Check 2**: 
+**Check 1**: 2026-12-01 - Ben Laking (bl578), **Check 2**: 2026-12-19 - Daniel Eaton (de354)
