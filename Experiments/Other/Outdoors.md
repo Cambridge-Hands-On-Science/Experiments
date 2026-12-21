@@ -2,8 +2,7 @@
 
 **Read before doing any experiment outside**
 
-Last initially checked on 2026-11-19 by Asmita Niyogi (an637) and double-checked on XXXX-XX-XX by 
-
+Last initially checked on 2026-11-19 by Asmita Niyogi (an637) and double-checked on 2026-12-21 by Leah Helm (lkh53) 
 
 ## Tags
 
@@ -106,4 +105,4 @@ Some experiments can be demonstrated outside. Read this RA along with the experi
 
 **Check 1**: 2025-12-24 - Timothy Wong (chw55),  **Check 2**: 2026-01-12 - Jeremy Lee (rqjl2)
 
-**Check 1**: 2026-11-19 - Asmita Niyogi (an637),  **Check 2**: 
+**Check 1**: 2026-11-19 - Asmita Niyogi (an637),  **Check 2**: 2026-12-21 - Leah Helm (lkh53) 
