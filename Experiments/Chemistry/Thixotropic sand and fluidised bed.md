@@ -2,7 +2,7 @@
 
 **Looking at floating and sinking using a bed of sand** - Find out more about quicksand and how sand can behave like a fluid.
 
-Last initially checked on 2026-01-11 by Henry Warburton (hw653) and double-checked on 2026-01-11 by Isobel Gilham (ig419)
+Last initially checked on 2026-12-21 by Leah Helm (lkh53) and double-checked on 
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -218,3 +218,5 @@ Call first aider in event of injury.
 **Check 1**: 2025-02-08 - Jessica Trevelyan (jet81), **Check 2**: 2025-02-08 - Tara Doherty (ted37)
 
 **Check 1**: 2026-01-11 - Henry Warburton (hw653), **Check 2**: 2026-01-11 - Isobel Gilham (ig419)
+
+**Check 1**: 2026-12-21 - Leah Helm (lkh53) 
