@@ -2,7 +2,7 @@
 
 **Using glow sticks to talk about chemical kinetics.** - What do glowsticks and locusts have in common? Watch what happens as we heat them up and cool them down - how long can you get your glowstick to glow? How fast can you make the locusts move?
 
-Last initially checked on 2026-01-08 by Andrew Marriott (asm206) and double-checked on 2026-01-11 by Henry Warburton (hw653@acm.ac.uk)
+Last initially checked on 2026-12-21 by Leah Helm (lkh53) and double-checked on 
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -111,12 +111,12 @@ If Dry ice is used for packing away purposes, it can be left in well ventilated 
 
 **Affected People**: All
 
-**Before Mitigation**: Likelihood: 2, Severity: 3, Overall: 6
+**Before Mitigation**: Likelihood: 2, Severity: 3, Overall: 6 (medium)
 
 **Mitigation**: Take care not to break outer skin of glowstick. Demonstrator must know the location of the nearest eyewash. If giving glowsticks to children to take away, warn the parents/guardians that contents should not be allowed to come into contact with eyes and that glowsticks should not be put in the mouth or chewed. Ideally do not give glowsticks to children below the age of about eight years.
 If glowstick contents come in contact with skin, rinse immediately. If they get into an eye, demonstrator must call a first aider and may perform an eye wash if trained and confident to do so.
 
-**After Mitigation**: Likelihood: 1, Severity: 3, Overall: 3
+**After Mitigation**: Likelihood: 1, Severity: 3, Overall: 3 (low)
 
 <br/>
 
@@ -126,12 +126,12 @@ If glowstick contents come in contact with skin, rinse immediately. If they get 
 
 **Affected People**: All
 
-**Before Mitigation**: Likelihood: 3, Severity: 3, Overall: 9
+**Before Mitigation**: Likelihood: 3, Severity: 3, Overall: 9 (high)
 
 **Mitigation**: Do not allow anyone else to touch the ice water.
 If cold solution is spilt onto anyone rinse off with copious cold (but not freezing cold) water. Call a first aider in the case of injury.
 
-**After Mitigation**: Likelihood: 2, Severity: 3, Overall: 6
+**After Mitigation**: Likelihood: 2, Severity: 3, Overall: 6 (medium)
 
 <br/>
 
@@ -141,13 +141,13 @@ If cold solution is spilt onto anyone rinse off with copious cold (but not freez
 
 **Affected People**: All
 
-**Before Mitigation**: Likelihood: 2, Severity: 3, Overall: 6
+**Before Mitigation**: Likelihood: 2, Severity: 3, Overall: 6 (medium)
 
 **Mitigation**: Ensure that all electrical appliances and plugs are above ground level and safe from spills of salt solution. Do not allow children to put their hands in the cold solution. Do not allow anyone else to touch the lamp, dry hands if you need to touch it.
 Call first aider in the case of an injury/shock. Turn off electric power at mains.
 Read attached electrical RA.
 
-**After Mitigation**: Likelihood: 1, Severity: 3, Overall: 3
+**After Mitigation**: Likelihood: 1, Severity: 3, Overall: 3 (low)
 
 <br/>
 
@@ -157,12 +157,12 @@ Read attached electrical RA.
 
 **Affected People**: All
 
-**Before Mitigation**: Likelihood: 3, Severity: 2, Overall: 6
+**Before Mitigation**: Likelihood: 3, Severity: 2, Overall: 6 (medium)
 
 **Mitigation**: Advise children not to touch their eyes, if they have touched the wet glow sticks, as the salt will sting.
 If an accident occurs, call a first aider, who will consider giving an eyewash.
 
-**After Mitigation**: Likelihood: 2, Severity: 2, Overall: 4
+**After Mitigation**: Likelihood: 2, Severity: 2, Overall: 4 (medium)
 
 <br/>
 
@@ -172,12 +172,12 @@ If an accident occurs, call a first aider, who will consider giving an eyewash.
 
 **Affected People**: All
 
-**Before Mitigation**: Likelihood: 3, Severity: 3, Overall: 9
+**Before Mitigation**: Likelihood: 3, Severity: 3, Overall: 9 (high)
 
 **Mitigation**: Warn children not to touch lamp. Do not leave lamp on for unnecessarily long periods of time.
 Call a first aider in case of injury. Bathe affected area under tepid water for at least 10 minutes if you suspect a burn.
 
-**After Mitigation**: Likelihood: 2, Severity: 2, Overall: 4
+**After Mitigation**: Likelihood: 2, Severity: 2, Overall: 4 (medium)
 
 <br/>
 
@@ -187,12 +187,12 @@ Call a first aider in case of injury. Bathe affected area under tepid water for 
 
 **Affected People**: All
 
-**Before Mitigation**: Likelihood: 3, Severity: 2, Overall: 6
+**Before Mitigation**: Likelihood: 3, Severity: 2, Overall: 6 (medium)
 
 **Mitigation**: Demonstrator to check at beginning of experiment that the magnets are firmly in place in the wooden "molecules". Do not use if magnets are not firmly in place.
 Call first aider in case of injury.
 
-**After Mitigation**: Likelihood: 1, Severity: 2, Overall: 2
+**After Mitigation**: Likelihood: 1, Severity: 2, Overall: 2 (low)
 
 <br/>
 
@@ -202,14 +202,14 @@ Call first aider in case of injury.
 
 **Affected People**: All
 
-**Before Mitigation**: Likelihood: 1, Severity: 4, Overall: 4
+**Before Mitigation**: Likelihood: 1, Severity: 4, Overall: 4 (medium)
 
 **Mitigation**:  Demonstrator should keep tanks away from table edges and should watch lively children so they don't knock the tanks over.
 
 Demonstrator should be aware of any breathing changes, rash, runny nose that occurs to them when they are near the locusts, and should not perform experiment if they get these symptoms. Demonstrator should also be aware of the possibility that others may be allergic/get an asthma attack.
 Do not demonstrate if you find yourself to be allergic to locusts. Call a first aider in the event of an asthma attack. Calm person down, sit them down. Get person to use inhaler if they have one.
 
-**After Mitigation**: Likelihood: 1, Severity: 3, Overall: 3
+**After Mitigation**: Likelihood: 1, Severity: 3, Overall: 3 (low)
 
 <br/>
 
@@ -245,3 +245,4 @@ Do not demonstrate if you find yourself to be allergic to locusts. Call a first 
 
 **Check 1**: 2026-01-08 - Andrew Marriott (asm206), **Check 2**: 2026-01-11 - Henry Warburton (hw653)
 
+**Check 1**2026-12-21 - Leah Helm (lkh53) 
