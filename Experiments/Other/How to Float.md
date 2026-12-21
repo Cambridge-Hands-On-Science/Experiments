@@ -2,7 +2,7 @@
 
 **Keeping demonstrators happy.**
 
-Last initially checked on 2026-11-19 by Asmita Niyogi (an637) and double-checked on XXXX-XX-XX by 
+Last initially checked on 2026-11-19 by Asmita Niyogi (an637) and double-checked on 2026-12-21 by Leah Helm (lkh53) 
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -153,6 +153,6 @@ After the injury it is useful to have an idea of what caused it and how to preve
 
 **Check 1**: 2025-11-23 - Timothy Wong (chw55), **Check 2**: 2025-11-29 - Jessica Trevelyan (jet81)
 
-**Check 1**: 2026-11-19 - Asmita Niyogi (an637), **Check 2**: 
+**Check 1**: 2026-11-19 - Asmita Niyogi (an637), **Check 2**: 2026-12-21 - Leah Helm (lkh53) 
 
 
