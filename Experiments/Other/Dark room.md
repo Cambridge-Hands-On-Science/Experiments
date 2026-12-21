@@ -2,7 +2,7 @@
 
 **To be read before doing experiments in a dark room**
 
-Last initially checked on 2026-11-19 by Asmita Niyogi (an637) and double-checked on XXXX-XX-XX by 
+Last initially checked on 2026-11-19 by Asmita Niyogi (an637) and double-checked on 2026-12-21 by Leah Helm (lkh53)  
 
 
 ## Tags
@@ -117,6 +117,6 @@ Some experiments are best performed in a dark room, read this RA in along with t
 
 **Check 1**: 2025-11-23 - John Leung (cfl35), **Check 2**: 2025-11-29 - Jessica Trevelyan (jet81)
 
-**Check 1**: 2026-11-19 - Asmita Niyogi (an637), **Check 2**: 
+**Check 1**: 2026-11-19 - Asmita Niyogi (an637), **Check 2**: 2026-12-21 - Leah Helm (lkh53) 
 
 <!-- (duplicate as necessary) -->
