@@ -2,7 +2,7 @@
 
 An experiment to introduce children to pulsars, explain what they are and how they can be used as clocks and to find out about the interstellar medium. 
 
-Last initially checked on 2026-11-09 by Daniel Eaton (de354) and double-checked on  by  ()
+Last initially checked on 2026-11-09 by Daniel Eaton (de354) and double-checked on 2026-12-21 by Leah Helm (lkh53) 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
 
@@ -105,5 +105,5 @@ Call a first aider in the event of an emergency.
 
 **Check 1**: 2025-11-23 - Daniel Eaton (de354), **Check 2**: 2025-12-01 - Maisie Howard (mah243)
 
-**Check 1**: 2026-11-09 - Daniel Eaton (de354), **Check 2**: 
+**Check 1**: 2026-11-09 - Daniel Eaton (de354), **Check 2**: 2026-12-21 - Leah Helm (lkh53) 
 
