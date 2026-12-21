@@ -2,8 +2,7 @@
 
 **Recruiting passersby by experiments. ** - Taking experiments out of the venue to convince passersby to turn up. 
 
-Last initially checked on 2026-11-19 by Asmita Niyogi (an637) and double-checked on XXXX-XX-XX by 
-
+Last initially checked on 2026-11-19 by Asmita Niyogi (an637) and double-checked on 2026-12-21 by Leah Helm (lkh53) 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
 
@@ -148,5 +147,5 @@ It's worth noting some councils in the UK have restrictions on street trading an
 
 **Check 1**: 2025-12-24 - Timothy Wong (chw55), **Check 2**: 2026-01-12 - Jeovana Ip (jci25)
 
-**Check 1**: 2026-11-19 - Asmita Niyogi (an637), **Check 2**: 
+**Check 1**: 2026-11-19 - Asmita Niyogi (an637), **Check 2**: 2026-12-21 - Leah Helm (lkh53) 
 
