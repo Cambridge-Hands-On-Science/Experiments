@@ -2,7 +2,7 @@
 
 **Exploring surface tension through floating paperclips and racing boats** 
 
-Last initially checked on 2026-11-11 by Lenny Hall and double-checked on 20xx-xx-xx
+Last initially checked on 2026-11-11 by Lenny Hall and double-checked on 2026-12-21 by Leah Helm (lkh53) 
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -222,6 +222,6 @@ Call a first aider in the case of an injury.
 
 **Check 1**: 2025-11-29 - Daniel Eaton (de354), **Check 2**: 2026-01-12 - Leah Helm (lkh53)
 
-**Check 1**: 2026-11-11 - Lenny Hall (lph33), **Check 2**: 
+**Check 1**: 2026-11-11 - Lenny Hall (lph33), **Check 2**: 2026-12-21 by Leah Helm (lkh53) 
 
 
