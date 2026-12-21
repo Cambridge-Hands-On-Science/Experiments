@@ -2,7 +2,7 @@
 
 **Read before demonstrating any experiment that uses mains electricity** 
 
-Last initially checked on 2026-11-19 by Asmita Niyogi (an637) and double-checked on XXXX-XX-XX by 
+Last initially checked on 2026-11-19 by Asmita Niyogi (an637) and double-checked on 2026-12-21 by Leah Helm (lkh53) 
 
 
 ## Tags
@@ -109,6 +109,6 @@ Boxes containing electrical equipment should be fully closed when packing away, 
 
 **Check 1**: 2025-12-22 - Timothy Wong (chw55),  **Check 2**: 2026-01-12 - Leah Helm (lkh53)
 
-**Check 1**: 2026-11-19 - Asmita Niyogi (an637),  **Check 2**: 
+**Check 1**: 2026-11-19 - Asmita Niyogi (an637),  **Check 2**: 2026-12-21 - Leah Helm (lkh53) 
 
 <!-- (duplicate as necessary) -->
