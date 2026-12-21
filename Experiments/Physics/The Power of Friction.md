@@ -2,7 +2,7 @@
 
 **(Brief Description)** - See how strong two interleaved books are
 
-Last initially checked on 2026-11-11 by Lenny Hall and double-checked on 20xx-xx-xx
+Last initially checked on 2026-11-11 by Lenny Hall and double-checked on 2026-12-21 by Leah Helm (lkh53) 
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -111,6 +111,6 @@ Have people try to pull them apart in a tug-of-war fashion. It's basically impos
 
 **Check 1**: 2025-11-29 - Daniel Eaton (de354), **Check 2**: 2025-11-29 - Evelyn Bassett (ejb228)
 
-**Check 1**: 2026-11-11 - Lenny Hall (lph33), **Check 2**:
+**Check 1**: 2026-11-11 - Lenny Hall (lph33), **Check 2**: 2026-12-21 - Leah Helm (lkh53) 
 
 <!-- (duplicate as necessary) -->
