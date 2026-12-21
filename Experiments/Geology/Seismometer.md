@@ -2,7 +2,7 @@
 
 **A seismometer and lots of explanation** - Find out about the structure of the earth, and how we have found it out despite only digging down 0.2% of its depth.
 
-Last initially checked on 2026-11-19 by Zac Johnson (zlj20) and double-checked on 
+Last initially checked on 2026-11-19 by Zac Johnson (zlj20) and double-checked on 2026-12-21 by Leah Helm (lkh53)
 
 ## Tags
 <!--- Start Tags (DO NOT REMOVE THIS COMMENT) --->
@@ -214,5 +214,5 @@ In case of injury call a first aider.
 
 **Check 1**: 2025-11-23 - Isobel Gilham (ig419), **Check 2**: 2025-11-29 - Jessica Trevelyan (jet81)
 
-**Check 1**: 2026-11-19 - Zac Johnson (zlj20)
+**Check 1**: 2026-11-19 - Zac Johnson (zlj20) , **Check 2**: 2026-12-21 - Leah Helm (lkh53)
 
